@@ -32,12 +32,13 @@ from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Pla
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler, ocp_featured_media, ocp_search
 from ovos_workshop.skills.common_play import OVOSCommonPlaybackSkill
+from ovos_workshop.skills.converse import ConversationalSkill
 
 from .engine import Game, new_game, normalize
 from .picture import compose, data_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png"
-DEFAULTS = {"music": True, "music_volume": 30, "pictures": True}
+DEFAULTS = {"music": True, "music_volume": 30, "pictures": True, "layout": "auto"}
 #: the band: cruising, red alert, docked, and the victory
 MUSIC = {"green": {"style": "funk", "tempo": 92, "parts": ["drums", "bass", "strings", "organ"]},
          "yellow": {"style": "funk", "tempo": 92, "parts": ["drums", "bass", "strings", "organ"]},
@@ -46,7 +47,7 @@ MUSIC = {"green": {"style": "funk", "tempo": 92, "parts": ["drums", "bass", "str
 WON_MUSIC = {"style": "march", "tempo": 116, "parts": ["drums", "bass", "brass", "strings"]}
 
 
-class StarPatrolSkill(OVOSCommonPlaybackSkill):
+class StarPatrolSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
     """A common play skill too: OCP takes every "play ...", so "play Star Patrol"
     comes here through OCP's search, as a game (MediaType.GAME)."""
 
@@ -60,6 +61,7 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
     def __init__(self, *args, **kwargs):
         self.game = None               # the Game while one is on
         self._music = None
+        self._orientation = None       # "portrait" or "landscape", as the screen says
         kwargs.setdefault("supported_media", list(MediaType))
         kwargs.setdefault("skill_voc_filename", "starpatrol_skill")
         kwargs.setdefault("skill_icon", ICON)
@@ -67,10 +69,39 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
                          resume_handler=self._ocp_resume, **kwargs)
 
     def initialize(self):
+        self.add_event("ovos.phal.sensor", self.handle_sensor)
+        threading.Thread(target=self._ask_orientation, daemon=True).start()
+        self.add_event(f"{self.skill_id}.turn", self.handle_turn)
         try:
             self.register_ocp_keyword(MediaType.GAME, "game_name", self._words()["names"] + [self._words()["title"]])
         except Exception as e:                      # an older OCP, or none
             self.log.debug(f"no OCP keywords: {e}")
+
+    # -- the screen: standing or lying -----------------------------------------
+
+    def _ask_orientation(self):
+        """Emkay's browser tells which way the screen stands (ovos-phal-plugin-browser)."""
+        answer = self.bus.wait_for_response(
+            Message("ovos.phal.sensor.get", {"sensor_ids": ["screen_orientation"]}),
+            "ovos.phal.sensor.get.response", timeout=3)
+        reading = ((answer.data.get("sensors") or {}).get("screen_orientation") or {}) if answer else {}
+        if reading.get("state") in ("portrait", "landscape"):
+            self._orientation = reading["state"]
+
+    def handle_sensor(self, message):
+        data = message.data or {}
+        if data.get("sensor_id") == "screen_orientation" and data.get("state") in ("portrait", "landscape"):
+            changed = data["state"] != self._orientation
+            self._orientation = data["state"]
+            if changed and self.game:
+                self._show()
+
+    def _portrait(self):
+        """A standing screen: set so, or (auto) the screen says it stands."""
+        layout = self._setting("layout")
+        if layout in ("portrait", "landscape"):
+            return layout == "portrait"
+        return self._orientation == "portrait"
 
     # -- settings and texts --------------------------------------------------
 
@@ -139,6 +170,13 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
         self._save()
         self._keep_active()
 
+    def _leave(self):
+        """Out of the active skills: what is said is everybody's again."""
+        try:
+            self.deactivate()
+        except Exception:
+            pass
+
     def _keep_active(self):
         activate = getattr(self, "activate", None)
         if activate:
@@ -151,11 +189,18 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
         return self.game is not None
 
     def converse(self, message=None):
-        """While a game is on, what is said goes to the game."""
+        """While a game is on, what is said goes to the game - before any other
+        skill's intents ("down" is the game's, not the screen brightness'). The
+        answer to ovos-core is quick; the turn is played on the skill's own event."""
         if not self.game or message is None:
             return False
-        self.play_turn((message.data.get("utterances") or [""])[0])
+        utterance = (message.data.get("utterances") or [""])[0]
+        self.bus.emit(message.forward(f"{self.skill_id}.turn", {"utterance": utterance}))
         return True
+
+    def handle_turn(self, message):
+        if self.game:
+            self.play_turn(message.data.get("utterance", ""))
 
     def play_turn(self, utterance):
         if self._match(utterance, "quit"):
@@ -175,6 +220,7 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
             self._play_music()
             self.speak(answer)
             self.game = None
+            self._leave()
             self._ocp_stopped()
             return
         if game.g["lost"]:
@@ -189,6 +235,7 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
 
     def end(self):
         self.game = None
+        self._leave()
         self._stop_music()
         self._ocp_stopped()
         try:
@@ -196,10 +243,17 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
         except Exception:
             pass
 
+    def can_stop(self, message=None):
+        """The stop pipeline asks first: "stop" ends a game that is on."""
+        return bool(self.game)
+
     def stop(self):
+        """"Stop": the game is saved and ends - "play ..." goes on with it."""
         if self.game:
             self._save()
+            bye = self._say("bye")
             self.end()
+            self.speak(bye)
             return True
         return False
 
@@ -257,7 +311,7 @@ class StarPatrolSkill(OVOSCommonPlaybackSkill):
         if not self.game or not self._setting("pictures"):
             return
         words = self.game.words
-        self.gui["image"] = data_url(compose(self.game, words["title"]))
+        self.gui["image"] = data_url(compose(self.game, words["title"], portrait=self._portrait()))
         self.gui["title"] = words["title"]
         self.gui["caption"] = ""
         self.gui["fill"] = "PreserveAspectFit"

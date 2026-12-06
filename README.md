@@ -6,7 +6,7 @@ runs out. A voice game after the classic space game from 1971 that many of us fi
 old home and school computers, with the bridge's control panel glowing on the screen and the jam band
 playing. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-![Star Patrol on the screen](screenshot.png)
+<img src='screenshot.png' alt='Star Patrol on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Star Patrol on a standing screen' height='300'/>
 
 ## Examples
 
@@ -22,8 +22,8 @@ playing. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 "langtræk scanner", "nærmeste base", "stop spillet"                     (Danish)
 ```
 
-While you play, everything you say goes to the game – until you say *stop playing*, or a few minutes
-pass in silence.
+While you play, everything you say goes to the game first – before any other skill – until you
+say *stop* or *stop playing* (the game is saved), or a few minutes pass in silence.
 
 ## How it plays
 
@@ -73,6 +73,10 @@ are the condition lamp, the energy and shield gauges, the torpedoes, and the gal
 quadrants you have seen. Everything is in deep space blue with glowing orange and violet, cyan
 gauges and rounded panels. It is one plain SVG, so it shows on every screen, the Mark II's too.
 
+On a standing screen – Emkay on a phone – the bridge stands too: the alarm on top, the viewscreen
+in the full width, the gauges under it, and the galaxy map at the bottom. Emkay's browser tells the
+skill which way the screen stands, and when you turn the phone, the picture turns with it.
+
 The [jam band](https://github.com/emkay-voice/ovos-skill-jamband) plays cool funk while you cruise,
 rock on red alert, bossa nova when you are docked, and a march when the galaxy is safe.
 
@@ -80,6 +84,7 @@ rock on red alert, bossa nova when you are docked, and a march when the galaxy i
 
 - **Show pictures** – on.
 - **Music from the jam band** – on, at **30 %**.
+- **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
 
 ## For developers
 

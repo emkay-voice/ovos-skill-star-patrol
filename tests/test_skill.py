@@ -79,3 +79,49 @@ def test_ocp_starts_and_is_told_when_it_is_over(skill):
     turn(skill, "stop playing")
     assert skill.game is None
     assert sent(skill, "ovos.common_play.player.state")[-1].data["state"] == 0
+
+
+def test_stop_stops_the_game(skill):
+    """ovos-core's stop pipeline asks the skill (can_stop) and then stops it."""
+    skill.handle_play(say("play star patrol"))
+    answers = []
+    skill.bus.on("skill.stop.pong", lambda m: answers.append(m.data["can_handle"]))
+    skill.bus.emit(Message(f"{skill.skill_id}.stop.ping", {}))
+    assert answers == [True]
+    skill.bus.emit(Message(f"{skill.skill_id}.stop", {}))
+    assert not skill.game and not skill.can_stop()
+    assert "Say play" in skill.said[-1] or "Say continue" in skill.said[-1]
+
+
+def test_the_game_goes_first_through_ovos_core(skill):
+    """ovos-core asks the active skills first (converse): the game takes what is said,
+    so "down" is the game's - not another skill's (screen brightness)."""
+    skill.handle_play(say("play star patrol"))
+    answers = []
+    skill.bus.on("skill.converse.pong", lambda m: answers.append(("pong", m.data["can_handle"])))
+    skill.bus.on("skill.converse.response", lambda m: answers.append(("response", m.data["result"])))
+    skill.bus.emit(Message(f"{skill.skill_id}.converse.ping", {}))
+    said = len(skill.said)
+    skill.bus.emit(Message(f"{skill.skill_id}.converse.request", {"utterances": ["status"], "lang": "en-US"}))
+    import time
+    for _ in range(50):                       # ovos-workshop answers converse on a thread
+        if ("response", True) in answers:
+            break
+        time.sleep(0.1)
+    time.sleep(0.2)
+    assert ("pong", True) in answers and ("response", True) in answers and len(skill.said) == said + 1
+    assert sent(skill, "intent.service.skills.activate")
+    turn(skill, "stop playing")
+    assert sent(skill, "intent.service.skills.deactivate")
+
+
+def test_a_standing_screen(skill):
+    """Emkay's screen stands: the bridge is drawn standing."""
+    import base64
+    skill.handle_play(say("play star patrol"))
+    assert 'viewBox="0 0 800 500"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()
+    skill.bus.emit(Message("ovos.phal.sensor", {"sensor_id": "screen_orientation", "state": "portrait"}))
+    assert 'viewBox="0 0 480 960"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()
+    skill.settings["layout"] = "landscape"
+    skill._show()
+    assert 'viewBox="0 0 800 500"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()

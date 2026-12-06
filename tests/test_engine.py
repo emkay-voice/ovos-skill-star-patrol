@@ -162,3 +162,11 @@ def test_every_language_has_every_text(lang):
 def test_every_language_is_understood_and_can_be_won(lang):
     report = bot.check(engine, words_for(lang))
     assert int(report["won"].split("/")[0]) >= 2
+
+
+@pytest.mark.parametrize("portrait", [False, True])
+def test_the_picture(words, portrait):
+    gm = game(words)
+    svg = compose(gm, "Star Patrol", portrait=portrait)
+    assert svg.startswith("<svg") and ('viewBox="0 0 480 960"' in svg) == portrait
+    assert "STAR PATROL" in svg and words["say"]["hud_galaxy"] in svg
