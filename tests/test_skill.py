@@ -125,3 +125,29 @@ def test_a_standing_screen(skill):
     skill.settings["layout"] = "landscape"
     skill._show()
     assert 'viewBox="0 0 800 500"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()
+
+
+def test_the_control_panel_page(skill):
+    """controlpanel.json's status block, and its buttons, over the bus."""
+    import json
+    from conftest import ROOT
+    page = json.loads((ROOT / "controlpanel.json").read_text())
+    assert page["bus"] == "ovos.starpatrol." and (ROOT / page["icon"]).exists()
+    for lang in [d.name for d in (ROOT / "locale").iterdir()]:
+        texts = json.loads((ROOT / "locale" / lang / "controlpanel.json").read_text())
+        wanted = {v for v in json.dumps(page).split('"') if v.startswith("starpatrol.")}
+        assert wanted <= set(texts), (lang, wanted - set(texts))
+    answers = []
+    skill.bus.on("ovos.starpatrol.status.response", lambda m: answers.append(m.data))
+    skill.bus.emit(Message("ovos.starpatrol.status", {}))
+    assert answers[-1] == {"saved": False, "playing": False}
+    skill.bus.emit(Message("ovos.starpatrol.start", {}))
+    assert skill.game is not None
+    skill.bus.emit(Message("ovos.starpatrol.status", {}))
+    assert answers[-1]["saved"] and answers[-1]["playing"]
+    skill.bus.emit(Message("ovos.starpatrol.stop", {}))
+    skill.bus.emit(Message("ovos.starpatrol.status", {}))
+    assert answers[-1]["saved"] and not answers[-1]["playing"]
+    skill.bus.emit(Message("ovos.starpatrol.reset", {}))
+    skill.bus.emit(Message("ovos.starpatrol.status", {}))
+    assert answers[-1] == {"saved": False, "playing": False}

@@ -1,0 +1,117 @@
+{
+ "controlpanel": 1,
+ "id": "starpatrol",
+ "title": "starpatrol.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.starpatrol.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "starpatrol.intro"
+  },
+  {
+   "type": "status",
+   "heading": "starpatrol.game",
+   "query": "ovos.starpatrol.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "starpatrol.none",
+     "when": "!saved"
+    },
+    {
+     "text": "starpatrol.playing",
+     "when": "playing"
+    },
+    {
+     "label": "starpatrol.krakons",
+     "value": "{krakons}",
+     "when": "saved"
+    },
+    {
+     "label": "starpatrol.days",
+     "value": "{days}",
+     "when": "saved"
+    },
+    {
+     "label": "starpatrol.date",
+     "value": "{date}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "starpatrol.play",
+     "send": "ovos.starpatrol.start",
+     "done": "starpatrol.started",
+     "when": "!playing"
+    },
+    {
+     "label": "starpatrol.reset",
+     "send": "ovos.starpatrol.reset",
+     "done": "starpatrol.was_reset",
+     "when": "saved",
+     "confirm": "starpatrol.confirm_reset"
+    },
+    {
+     "label": "starpatrol.stop",
+     "send": "ovos.starpatrol.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "starpatrol.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "starpatrol.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "music",
+     "label": "starpatrol.music",
+     "type": "checkbox",
+     "default": true,
+     "hint": "starpatrol.music_hint"
+    },
+    {
+     "name": "music_volume",
+     "label": "starpatrol.music_volume",
+     "type": "slider",
+     "default": 30,
+     "min": 5,
+     "max": 100,
+     "step": 5
+    },
+    {
+     "name": "layout",
+     "label": "starpatrol.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "starpatrol.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "starpatrol.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "starpatrol.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

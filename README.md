@@ -82,6 +82,8 @@ rock on red alert, bossa nova when you are docked, and a march when the galaxy i
 
 ## Settings
 
+In the control panel (*Star Patrol*, under Everyday): the game on now or the saved one, start it on the device, start over, stop – and:
+
 - **Show pictures** – on.
 - **Music from the jam band** – on, at **30 %**.
 - **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.

@@ -72,6 +72,10 @@ class StarPatrolSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         self.add_event("ovos.phal.sensor", self.handle_sensor)
         threading.Thread(target=self._ask_orientation, daemon=True).start()
         self.add_event(f"{self.skill_id}.turn", self.handle_turn)
+        # the control panel's page (controlpanel.json)
+        for msg_type, handler in (("status", self.handle_panel_status), ("start", self.handle_panel_start),
+                                  ("reset", self.handle_panel_reset), ("stop", self.handle_panel_stop)):
+            self.add_event("ovos.starpatrol." + msg_type, handler)
         try:
             self.register_ocp_keyword(MediaType.GAME, "game_name", self._words()["names"] + [self._words()["title"]])
         except Exception as e:                      # an older OCP, or none
@@ -343,3 +347,27 @@ class StarPatrolSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         if self._music:
             self.bus.emit(Message("ovos.jamband.background.stop", {"finish": True}))
             self._music = None
+
+    # -- the control panel ----------------------------------------------------------------
+
+    def handle_panel_status(self, message):
+        """The game on now, or the saved one: for the page's status block."""
+        g = self.game.g if self.game else self._load_game()
+        saved = bool(g and not g.get("won") and not g.get("lost"))
+        data = {"saved": saved, "playing": self.game is not None}
+        if saved:
+            data.update({"krakons": len(g["krakons"]), "days": f'{max(0, g["end"] - g["date"]):.1f}', "date": f'{g["date"]:.1f}'})
+        self.bus.emit(message.response(data))
+
+    def handle_panel_start(self, message):
+        self.start()
+        self.bus.emit(message.response({"started": True}))
+
+    def handle_panel_reset(self, message):
+        if self.game:
+            self.end()
+        self._forget_save()
+        self.bus.emit(message.response({"reset": True}))
+
+    def handle_panel_stop(self, message):
+        self.bus.emit(message.response({"stopped": self.stop()}))
