@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-star-patrol.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-star-patrol",
+  "package_name": "ovos-skill-star-patrol",
+  "pip_spec": "ovos-skill-star-patrol",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Star Patrol",
+  "description": "Ha kommandoen over romskipet Emkay med stemmen: jakt på krakonene gjennom galaksen med skjold, laser og torpedoer, og legg til ved stjernebaser. Et stemmespill etter det klassiske romspillet fra 1971, med et lysende kontrollpanel på skjermen og musikk. Si «spill Star Patrol».",
+  "examples": [
+    "spill Star Patrol",
+    "skjold 500",
+    "torpedo",
+    "torpedo kurs 3",
+    "fly opp",
+    "kurs 2,5 warp 1",
+    "langtrekkende skanner",
+    "nærmeste base",
+    "status"
+  ],
+  "tags": [
+    "emkay",
+    "spill",
+    "verdensrommet",
+    "strategi",
+    "klassiker"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png"
+}

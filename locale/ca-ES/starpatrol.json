@@ -1,0 +1,261 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "la patrulla estel·lar",
+  "patrulla estel·lar",
+  "el joc de l'espai",
+  "joc de l espai"
+ ],
+ "shields": [
+  "escuts",
+  "escut",
+  "puja els escuts",
+  "posa els escuts"
+ ],
+ "torpedo": [
+  "torpede",
+  "torpedes",
+  "llança un torpede",
+  "foc torpede"
+ ],
+ "lasers": [
+  "làser",
+  "laser",
+  "dispara el làser",
+  "foc làser"
+ ],
+ "long_scan": [
+  "escàner de llarg abast",
+  "escaneig de llarg abast",
+  "escaneig llarg",
+  "escaneja al voltant"
+ ],
+ "base": [
+  "base més propera",
+  "busca una base",
+  "rumb a la base",
+  "on és la base",
+  "base estel·lar"
+ ],
+ "computer": [
+  "ordinador",
+  "on són els kracons",
+  "on és el kracó",
+  "busca kracons",
+  "kracó més proper"
+ ],
+ "status": [
+  "estat",
+  "informe",
+  "com anem",
+  "energia",
+  "quanta energia"
+ ],
+ "scan": [
+  "escaneja",
+  "escàner",
+  "escaneig curt",
+  "mira",
+  "on som",
+  "què hi ha aquí"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què puc fer",
+  "ordres"
+ ],
+ "fly": [
+  "vola",
+  "navega",
+  "pilota",
+  "ves"
+ ],
+ "course": [
+  "rumb",
+  "direcció"
+ ],
+ "warp": [
+  "curvatura",
+  "warp",
+  "velocitat"
+ ],
+ "sectors": [
+  "caselles",
+  "casella",
+  "sectors",
+  "sector"
+ ],
+ "full": [
+  "ple",
+  "plens",
+  "màxim",
+  "max",
+  "tot"
+ ],
+ "quit": [
+  "para el joc",
+  "deixa de jugar",
+  "vull parar",
+  "posa el joc en pausa",
+  "surt del joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "partida nova"
+ ],
+ "numbers": [
+  "u",
+  "dos",
+  "tres",
+  "quatre",
+  "cinc",
+  "sis",
+  "set",
+  "vuit",
+  "nou"
+ ],
+ "ways": {
+  "right": [
+   "dreta",
+   "a la dreta"
+  ],
+  "up_right": [
+   "amunt a la dreta",
+   "amunt dreta",
+   "nord-est",
+   "nord est"
+  ],
+  "up": [
+   "amunt",
+   "dalt",
+   "nord"
+  ],
+  "up_left": [
+   "amunt a l'esquerra",
+   "amunt esquerra",
+   "nord-oest",
+   "nord oest"
+  ],
+  "left": [
+   "esquerra",
+   "a l'esquerra",
+   "oest"
+  ],
+  "down_left": [
+   "avall a l'esquerra",
+   "avall esquerra",
+   "sud-oest",
+   "sud oest"
+  ],
+  "down": [
+   "avall",
+   "baix",
+   "sud"
+  ],
+  "down_right": [
+   "avall a la dreta",
+   "avall dreta",
+   "sud-est",
+   "sud est"
+  ]
+ },
+ "way": {
+  "right": "a la dreta",
+  "up_right": "amunt a la dreta",
+  "up": "amunt",
+  "up_left": "amunt a l'esquerra",
+  "left": "a l'esquerra",
+  "down_left": "avall a l'esquerra",
+  "down": "avall",
+  "down_right": "avall a la dreta"
+ },
+ "count": {
+  "K": [
+   "un Kracó",
+   "{n} Kracons",
+   "cap Kracó"
+  ],
+  "B": [
+   "una base estel·lar",
+   "{n} bases estel·lars",
+   "cap base"
+  ],
+  "*": [
+   "una estrella",
+   "{n} estrelles",
+   "cap estrella"
+  ],
+  "S": [
+   "una casella",
+   "{n} caselles",
+   "cap casella"
+  ]
+ },
+ "say": {
+  "intro": "Capità al pont! Els Kracons han envaït la nostra galàxia. Tu comandes la nau Emkay. Troba'ls i destrueix-los tots abans que passin 40 dies. Vola amb rumb i curvatura – rumb 1 és a la dreta, 3 amunt, 5 a l'esquerra, 7 avall – o digues simplement vola amunt. Puja els escuts, dispara làser i torpedes, i atraca en una base estel·lar per recarregar energia. Digues ajuda per sentir les ordres.",
+  "welcome_back": "Benvingut de nou al pont, capità.",
+  "bye": "El diari de bord està desat. Digues juga a Star Patrol per tornar al pont.",
+  "lost": "Digues juga a Star Patrol per tornar-ho a provar.",
+  "in_quadrant": "Som a {name}. Aquí hi ha {what}.",
+  "krakon_at": "Un Kracó {where}.",
+  "base_at": "La base estel·lar {where}.",
+  "bearing": "amb rumb {course}, a {steps}",
+  "red_alert": "Alerta vermella! Escuts a {shields}.",
+  "low_energy": "L'energia és baixa: {energy}.",
+  "docked": "Som atracats a la base estel·lar. Energia i torpedes al màxim.",
+  "status": "Energia {energy}, escuts {shields}, torpedes {torpedoes}. Kracons que queden: {krakons}. Dies que queden: {days}. Data estel·lar {date}.",
+  "shields_how": "Els escuts són a {shields}, energia {energy}. Digues per exemple: escuts 500.",
+  "shields_set": "Escuts a {shields}. Queden {energy} d'energia.",
+  "bad_course": "Un rumb és un nombre de l'1 al 9: 1 a la dreta, 3 amunt, 5 a l'esquerra, 7 avall.",
+  "no_torpedoes": "No ens queden torpedes. Atraca en una base estel·lar.",
+  "no_target": "No hi ha Kracons en aquest quadrant.",
+  "no_clear_shot": "L'ordinador no troba un tir lliure – hi ha una estrella al mig. Mou la nau, o fes servir el làser.",
+  "torpedo_away": "Torpede llançat, rumb {course}!",
+  "torpedo_krakon": "Impacte! La nau kracona esclata.",
+  "torpedo_base": "Oh no – el torpede ha tocat la nostra pròpia base estel·lar!",
+  "torpedo_star": "El torpede ha desaparegut dins d'una estrella.",
+  "torpedo_missed": "Fallat – el torpede ha sortit del quadrant.",
+  "lasers_how": "Quanta energia per al làser? En tenim {energy}. Digues per exemple: làser 300.",
+  "lasers_short": "No hi ha prou energia per a això. En tenim {energy}.",
+  "laser_hit": "Impacte de làser: {hit}. Al Kracó li queden {left}.",
+  "laser_destroyed": "Impacte de làser: {hit} – el Kracó està destruït!",
+  "krakon_fires": "Un Kracó dispara! {hit} als nostres escuts.",
+  "shields_left": "Escuts a {shields}.",
+  "quadrant_clear": "El quadrant està net. Queden a la galàxia: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Cap Kracó i cap base estel·lar als quadrants del voltant.",
+  "no_bases": "No queden bases estel·lars.",
+  "base_course": "Base estel·lar més propera: rumb {course}, curvatura {warp}.",
+  "computer_none": "Encara no hem trobat cap Kracó. Prova l'escàner de llarg abast.",
+  "computer_course": "Els Kracons més propers que coneixem: rumb {course}, curvatura {warp}.",
+  "fly_how": "Cap on? Digues per exemple: rumb 3 curvatura 1, o vola a l'esquerra.",
+  "blocked_star": "Hi ha una estrella al mig – ens aturem davant.",
+  "blocked_base": "Ens aturem davant de la base estel·lar.",
+  "blocked_krakon": "Hi ha un Kracó al mig – ens aturem.",
+  "edge": "Aquesta és la vora de la galàxia.",
+  "arrived": "Quadrant nou.",
+  "moved": "Hem avançat {steps}.",
+  "won": "Era l'últim Kracó! La galàxia està salvada, amb {days} dies de marge. Molt bé, capità!",
+  "lost_destroyed": "Els escuts han fallat – l'Emkay s'ha perdut. Queden a la galàxia: {krakons}.",
+  "lost_time": "S'ha acabat el temps. Encara a la galàxia: {krakons}.",
+  "lost_stranded": "Ens hem quedat sense energia i anem a la deriva. Queden a la galàxia: {krakons}.",
+  "help": "Digues: vola amunt, o rumb 3 curvatura 1 – curvatura 1 és un quadrant, o digues 3 caselles. Escuts 500. Làser 300. Torpede – o torpede rumb 2,5. Escaneja, escàner de llarg abast, estat, ordinador – per als Kracons més propers – i base més propera.",
+  "unknown": "Capità? Digues ajuda per sentir les ordres.",
+  "decimal": ",",
+  "and": "i",
+  "hud_energy": "ENERGIA",
+  "hud_shields": "ESCUTS",
+  "hud_torpedoes": "TORPEDES",
+  "hud_krakons": "KRACONS",
+  "hud_date": "DATA ESTEL·LAR",
+  "hud_days": "DIES",
+  "hud_galaxy": "GALÀXIA",
+  "hud_red": "ALERTA VERMELLA",
+  "hud_green": "TOT TRANQUIL",
+  "hud_yellow": "POCA ENERGIA",
+  "hud_docked": "ATRACATS"
+ }
+}

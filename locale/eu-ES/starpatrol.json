@@ -1,0 +1,258 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "izar patruila",
+  "espazio jokoa",
+  "espazioko jokoa"
+ ],
+ "shields": [
+  "ezkutuak",
+  "ezkutua",
+  "altxatu ezkutuak",
+  "jarri ezkutuak"
+ ],
+ "torpedo": [
+  "torpedoa",
+  "torpedoak",
+  "jaurti torpedo bat",
+  "su torpedoa"
+ ],
+ "lasers": [
+  "laserra",
+  "laser",
+  "tiro laserrarekin",
+  "su laserra"
+ ],
+ "long_scan": [
+  "irismen luzeko eskanerra",
+  "eskaneatze luzea",
+  "eskaneatu inguruan",
+  "eskaner luzea"
+ ],
+ "base": [
+  "base hurbilena",
+  "bilatu base bat",
+  "norabidea basera",
+  "non dago basea",
+  "izar basea"
+ ],
+ "computer": [
+  "ordenagailua",
+  "non daude krakonak",
+  "non dago krakona",
+  "bilatu krakonak",
+  "krakon hurbilena"
+ ],
+ "status": [
+  "egoera",
+  "txostena",
+  "nola goaz",
+  "energia",
+  "zenbat energia"
+ ],
+ "scan": [
+  "eskaneatu",
+  "eskanerra",
+  "eskaneatze laburra",
+  "begiratu",
+  "non gaude",
+  "zer dago hemen"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin dezaket",
+  "aginduak"
+ ],
+ "fly": [
+  "hegan egin",
+  "hegaz",
+  "nabigatu",
+  "gidatu",
+  "joan"
+ ],
+ "course": [
+  "norabidea",
+  "noranzkoa"
+ ],
+ "warp": [
+  "warp",
+  "abiadura",
+  "kurbadura"
+ ],
+ "sectors": [
+  "lauki",
+  "laukiak",
+  "sektore",
+  "sektoreak"
+ ],
+ "full": [
+  "beteta",
+  "betea",
+  "gehienez",
+  "max",
+  "dena"
+ ],
+ "quit": [
+  "gelditu jokoa",
+  "utzi jolasteari",
+  "gelditu nahi dut",
+  "pausa jokoa",
+  "irten jokotik"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "numbers": [
+  "bat",
+  "bi",
+  "hiru",
+  "lau",
+  "bost",
+  "sei",
+  "zazpi",
+  "zortzi",
+  "bederatzi"
+ ],
+ "ways": {
+  "right": [
+   "eskuinera",
+   "eskuin",
+   "ekialdea"
+  ],
+  "up_right": [
+   "gora eskuinera",
+   "goian eskuinean",
+   "ipar ekialdea"
+  ],
+  "up": [
+   "gora",
+   "goian",
+   "iparra"
+  ],
+  "up_left": [
+   "gora ezkerrera",
+   "goian ezkerrean",
+   "ipar mendebaldea"
+  ],
+  "left": [
+   "ezkerrera",
+   "ezker",
+   "mendebaldea"
+  ],
+  "down_left": [
+   "behera ezkerrera",
+   "behean ezkerrean",
+   "hego mendebaldea"
+  ],
+  "down": [
+   "behera",
+   "behean",
+   "hegoa"
+  ],
+  "down_right": [
+   "behera eskuinera",
+   "behean eskuinean",
+   "hego ekialdea"
+  ]
+ },
+ "way": {
+  "right": "eskuinera",
+  "up_right": "gora eskuinera",
+  "up": "gora",
+  "up_left": "gora ezkerrera",
+  "left": "ezkerrera",
+  "down_left": "behera ezkerrera",
+  "down": "behera",
+  "down_right": "behera eskuinera"
+ },
+ "count": {
+  "K": [
+   "krakon bat",
+   "{n} krakon",
+   "krakonik ez"
+  ],
+  "B": [
+   "izar base bat",
+   "{n} izar base",
+   "izar baserik ez"
+  ],
+  "*": [
+   "izar bat",
+   "{n} izar",
+   "izarrik ez"
+  ],
+  "S": [
+   "lauki bat",
+   "{n} lauki",
+   "laukirik ez"
+  ]
+ },
+ "say": {
+  "intro": "Kapitaina zubira! Krakonak gure galaxian sartu dira. Zuk agintzen duzu Emkay espazio-ontzia. Aurkitu eta suntsitu guztiak 40 egun igaro baino lehen. Hegan egin norabidearekin eta warparekin – 1 norabidea eskuinera da, 3 gora, 5 ezkerrera, 7 behera – edo esan besterik gabe hegan egin gora. Altxatu ezkutuak, egin tiro laserrarekin eta torpedoekin, eta atrakatu izar base batean energia lortzeko. Esan laguntza aginduak entzuteko.",
+  "welcome_back": "Ongi etorri berriro zubira, kapitaina.",
+  "bye": "Itsas-egunkaria gordeta dago. Esan jokatu Star Patrol zubira itzultzeko.",
+  "lost": "Esan jokatu Star Patrol berriro saiatzeko.",
+  "in_quadrant": "{name} koadrantean gaude. Hemen: {what}.",
+  "krakon_at": "Krakon bat {where}.",
+  "base_at": "Izar basea {where}.",
+  "bearing": "{course} norabidean, {steps} urrunago",
+  "red_alert": "Alerta gorria! Ezkutuak {shields}ean.",
+  "low_energy": "Energia baxua da: {energy}.",
+  "docked": "Izar basean atrakatuta gaude. Energia eta torpedoak beteta daude.",
+  "status": "Energia {energy}, ezkutuak {shields}, torpedoak {torpedoes}. Geratzen diren krakonak: {krakons}. Geratzen diren egunak: {days}. Izar data {date}.",
+  "shields_how": "Ezkutuak {shields}ean daude, energia {energy}. Esan adibidez: ezkutuak 500.",
+  "shields_set": "Ezkutuak {shields}ean. {energy} energia geratzen da.",
+  "bad_course": "Norabidea 1etik 9ra bitarteko zenbaki bat da: 1 eskuinera, 3 gora, 5 ezkerrera, 7 behera.",
+  "no_torpedoes": "Ez zaigu torpedorik geratzen. Atrakatu izar base batean.",
+  "no_target": "Ez dago krakonik koadrante honetan.",
+  "no_clear_shot": "Ordenagailuak ez du tiro librerik aurkitzen – izar bat dago bidean. Mugitu ontzia, edo erabili laserra.",
+  "torpedo_away": "Torpedoa jaurtita, {course} norabidea!",
+  "torpedo_krakon": "Jo dugu! Krakon ontzia lehertzen da.",
+  "torpedo_base": "Ai ez – torpedoak gure izar basea jo du!",
+  "torpedo_star": "Torpedoa izar baten barruan desagertu da.",
+  "torpedo_missed": "Huts – torpedoa koadrantetik atera da.",
+  "lasers_how": "Zenbat energia laserrarentzat? {energy} dugu. Esan adibidez: laserra 300.",
+  "lasers_short": "Ez dago horretarako energia nahikorik. {energy} dugu.",
+  "laser_hit": "Laser kolpea: {hit}. Krakonari {left} geratzen zaizkio.",
+  "laser_destroyed": "Laser kolpea: {hit} – krakona suntsituta dago!",
+  "krakon_fires": "Krakon batek tiro egiten du! {hit} gure ezkutuetan.",
+  "shields_left": "Ezkutuak {shields}ean.",
+  "quadrant_clear": "Koadrantea garbi dago. Galaxian geratzen dira: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Ez dago krakonik ez izar baserik inguruko koadranteetan.",
+  "no_bases": "Ez da izar baserik geratzen.",
+  "base_course": "Izar base hurbilena: {course} norabidea, warp {warp}.",
+  "computer_none": "Oraindik ez dugu krakonik aurkitu. Probatu irismen luzeko eskanerra.",
+  "computer_course": "Ezagutzen ditugun krakon hurbilenak: {course} norabidea, warp {warp}.",
+  "fly_how": "Nora? Esan adibidez: norabidea 3 warp 1, edo hegan egin ezkerrera.",
+  "blocked_star": "Izar bat dago bidean – aurrean gelditzen gara.",
+  "blocked_base": "Izar basearen aurrean gelditzen gara.",
+  "blocked_krakon": "Krakon bat dago bidean – gelditzen gara.",
+  "edge": "Hau da galaxiaren ertza.",
+  "arrived": "Koadrante berria.",
+  "moved": "Aurrera egin dugu: {steps}.",
+  "won": "Azken krakona zen! Galaxia salbu dago, eta {days} egun soberan ditugu. Oso ondo, kapitaina!",
+  "lost_destroyed": "Ezkutuek huts egin dute – Emkay galdu da. Galaxian geratzen dira: {krakons}.",
+  "lost_time": "Denbora amaitu da. Oraindik galaxian: {krakons}.",
+  "lost_stranded": "Energiarik gabe geratu gara eta noraezean goaz. Galaxian geratzen dira: {krakons}.",
+  "help": "Esan: hegan egin gora, edo norabidea 3 warp 1 – warp 1 koadrante bat da, edo esan 3 lauki. Ezkutuak 500. Laserra 300. Torpedoa – edo torpedoa norabidea 2,5. Eskaneatu, irismen luzeko eskanerra, egoera, ordenagailua – krakon hurbilenentzat – eta base hurbilena.",
+  "unknown": "Kapitaina? Esan laguntza aginduak entzuteko.",
+  "decimal": ",",
+  "and": "eta",
+  "hud_energy": "ENERGIA",
+  "hud_shields": "EZKUTUAK",
+  "hud_torpedoes": "TORPEDOAK",
+  "hud_krakons": "KRAKONAK",
+  "hud_date": "IZAR DATA",
+  "hud_days": "EGUNAK",
+  "hud_galaxy": "GALAXIA",
+  "hud_red": "ALERTA GORRIA",
+  "hud_green": "DENA LASAI",
+  "hud_yellow": "ENERGIA GUTXI",
+  "hud_docked": "ATRAKATUTA"
+ }
+}

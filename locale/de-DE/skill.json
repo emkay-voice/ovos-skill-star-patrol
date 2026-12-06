@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-star-patrol.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-star-patrol",
+  "package_name": "ovos-skill-star-patrol",
+  "pip_spec": "ovos-skill-star-patrol",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Star Patrol",
+  "description": "Kommandiere das Raumschiff Emkay mit der Stimme: Jage die Krakonen durch die Galaxie mit Schilden, Laser und Torpedos, und docke an Sternenbasen an. Ein Sprachspiel nach dem klassischen Weltraumspiel von 1971, mit einem leuchtenden Kontrollpult auf dem Bildschirm und Musik. Sag „spiel Star Patrol“.",
+  "examples": [
+    "spiel Star Patrol",
+    "Schilde 500",
+    "Torpedo",
+    "Torpedo Kurs 3",
+    "flieg hoch",
+    "Kurs 2,5 Warp 1",
+    "Langstreckenscan",
+    "nächste Basis",
+    "Status"
+  ],
+  "tags": [
+    "emkay",
+    "spiel",
+    "weltraum",
+    "strategie",
+    "klassiker"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png"
+}

@@ -1,0 +1,29 @@
+{
+  "skill_id": "ovos-skill-star-patrol.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-star-patrol",
+  "package_name": "ovos-skill-star-patrol",
+  "pip_spec": "ovos-skill-star-patrol",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Star Patrol",
+  "description": "Agindu Emkay espazio-ontzia ahotsarekin: ehizatu krakonak galaxian zehar ezkutuekin, laserrarekin eta torpedoekin, eta atrakatu izar baseetan. 1971ko espazio joko klasikoan oinarritutako ahots jokoa, pantailan kontrol panel distiratsu batekin eta musikarekin. Esan «jokatu Star Patrol».",
+  "examples": [
+    "jokatu Star Patrol",
+    "ezkutuak 500",
+    "torpedoa",
+    "torpedoa norabidea 3",
+    "hegan egin gora",
+    "norabidea 2,5 warp 1",
+    "irismen luzeko eskanerra",
+    "base hurbilena",
+    "egoera"
+  ],
+  "tags": [
+    "emkay",
+    "jokoa",
+    "espazioa",
+    "estrategia",
+    "klasikoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png"
+}

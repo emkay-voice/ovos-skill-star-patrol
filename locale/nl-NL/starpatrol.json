@@ -1,0 +1,256 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "de sterrenpatrouille",
+  "sterrenpatrouille",
+  "het ruimtespel",
+  "ruimtespel"
+ ],
+ "shields": [
+  "schilden",
+  "schild",
+  "schilden op",
+  "zet de schilden"
+ ],
+ "torpedo": [
+  "torpedo",
+  "torpedo's",
+  "vuur torpedo",
+  "lanceer torpedo"
+ ],
+ "lasers": [
+  "laser",
+  "lasers",
+  "vuur laser",
+  "laser vuren"
+ ],
+ "long_scan": [
+  "langeafstandsscan",
+  "langeafstandsscanner",
+  "lange scan",
+  "scan rondom"
+ ],
+ "base": [
+  "dichtstbijzijnde basis",
+  "zoek een basis",
+  "koers naar de basis",
+  "waar is de basis",
+  "sterrenbasis"
+ ],
+ "computer": [
+  "computer",
+  "waar zijn de krakonen",
+  "waar is de krakon",
+  "zoek krakonen",
+  "dichtstbijzijnde krakon"
+ ],
+ "status": [
+  "status",
+  "rapport",
+  "hoe gaat het",
+  "energie",
+  "hoeveel energie"
+ ],
+ "scan": [
+  "scan",
+  "scanner",
+  "korte scan",
+  "kijk",
+  "waar zijn we",
+  "wat is hier"
+ ],
+ "help": [
+  "help",
+  "hoe speel je het",
+  "wat kan ik doen",
+  "commando's"
+ ],
+ "fly": [
+  "vlieg",
+  "navigeer",
+  "stuur",
+  "ga"
+ ],
+ "course": [
+  "koers",
+  "richting"
+ ],
+ "warp": [
+  "warp",
+  "warpfactor",
+  "snelheid"
+ ],
+ "sectors": [
+  "vakjes",
+  "vakje",
+  "sectoren",
+  "sector"
+ ],
+ "full": [
+  "vol",
+  "volle",
+  "maximaal",
+  "max",
+  "alles"
+ ],
+ "quit": [
+  "stop het spel",
+  "stoppen met spelen",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "sluit het spel af"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "vanaf het begin",
+  "nieuw spel"
+ ],
+ "numbers": [
+  "een",
+  "twee",
+  "drie",
+  "vier",
+  "vijf",
+  "zes",
+  "zeven",
+  "acht",
+  "negen"
+ ],
+ "ways": {
+  "right": [
+   "rechts",
+   "oost"
+  ],
+  "up_right": [
+   "rechtsboven",
+   "omhoog naar rechts",
+   "noordoost"
+  ],
+  "up": [
+   "omhoog",
+   "boven",
+   "noord"
+  ],
+  "up_left": [
+   "linksboven",
+   "omhoog naar links",
+   "noordwest"
+  ],
+  "left": [
+   "links",
+   "west"
+  ],
+  "down_left": [
+   "linksonder",
+   "omlaag naar links",
+   "zuidwest"
+  ],
+  "down": [
+   "omlaag",
+   "beneden",
+   "zuid"
+  ],
+  "down_right": [
+   "rechtsonder",
+   "omlaag naar rechts",
+   "zuidoost"
+  ]
+ },
+ "way": {
+  "right": "rechts",
+  "up_right": "rechtsboven",
+  "up": "boven",
+  "up_left": "linksboven",
+  "left": "links",
+  "down_left": "linksonder",
+  "down": "beneden",
+  "down_right": "rechtsonder"
+ },
+ "count": {
+  "K": [
+   "één Krakon",
+   "{n} Krakonen",
+   "geen Krakonen"
+  ],
+  "B": [
+   "een sterrenbasis",
+   "{n} sterrenbases",
+   "geen sterrenbasis"
+  ],
+  "*": [
+   "één ster",
+   "{n} sterren",
+   "geen sterren"
+  ],
+  "S": [
+   "één vakje",
+   "{n} vakjes",
+   "geen vakjes"
+  ]
+ },
+ "say": {
+  "intro": "Kapitein op de brug! De Krakonen zijn ons sterrenstelsel binnengedrongen. Jij voert het bevel over het ruimteschip Emkay. Vind ze en vernietig ze allemaal, voordat er 40 dagen voorbij zijn. Vlieg met koers en warp – koers 1 is rechts, 3 omhoog, 5 links, 7 omlaag – of zeg gewoon vlieg omhoog. Zet de schilden op, vuur lasers en torpedo's af, en meer aan bij een sterrenbasis voor energie. Zeg help voor de commando's.",
+  "welcome_back": "Welkom terug op de brug, kapitein.",
+  "bye": "Het logboek is bewaard. Zeg speel Star Patrol om terug te gaan naar de brug.",
+  "lost": "Zeg speel Star Patrol om het opnieuw te proberen.",
+  "in_quadrant": "We zijn in {name}. Hier: {what}.",
+  "krakon_at": "Een Krakon {where}.",
+  "base_at": "De sterrenbasis {where}.",
+  "bearing": "op koers {course}, {steps} verderop",
+  "red_alert": "Rood alarm! Schilden op {shields}.",
+  "low_energy": "De energie is laag: {energy}.",
+  "docked": "We zijn aangemeerd bij de sterrenbasis. Energie en torpedo's zijn vol.",
+  "status": "Energie {energy}, schilden {shields}, torpedo's {torpedoes}. Krakonen over: {krakons}. Dagen over: {days}. Sterrendatum {date}.",
+  "shields_how": "De schilden staan op {shields}, energie {energy}. Zeg bijvoorbeeld: schilden 500.",
+  "shields_set": "Schilden op {shields}. Nog {energy} energie.",
+  "bad_course": "Een koers is een getal van 1 tot 9: 1 rechts, 3 omhoog, 5 links, 7 omlaag.",
+  "no_torpedoes": "We hebben geen torpedo's meer. Meer aan bij een sterrenbasis.",
+  "no_target": "Er zijn geen Krakonen in dit kwadrant.",
+  "no_clear_shot": "De computer vindt geen vrije schootslijn – er staat een ster in de weg. Verplaats het schip, of gebruik de laser.",
+  "torpedo_away": "Torpedo afgevuurd, koers {course}!",
+  "torpedo_krakon": "Voltreffer! Het Krakonschip ontploft.",
+  "torpedo_base": "O nee – de torpedo raakte onze eigen sterrenbasis!",
+  "torpedo_star": "De torpedo verdween in een ster.",
+  "torpedo_missed": "Mis – de torpedo vloog het kwadrant uit.",
+  "lasers_how": "Hoeveel energie voor de laser? We hebben {energy}. Zeg bijvoorbeeld: laser 300.",
+  "lasers_short": "Daar is niet genoeg energie voor. We hebben {energy}.",
+  "laser_hit": "Lasertreffer: {hit}. De Krakon heeft nog {left}.",
+  "laser_destroyed": "Lasertreffer: {hit} – de Krakon is vernietigd!",
+  "krakon_fires": "Een Krakon vuurt! {hit} op onze schilden.",
+  "shields_left": "Schilden op {shields}.",
+  "quadrant_clear": "Het kwadrant is vrij. Nog in het sterrenstelsel: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Geen Krakonen en geen sterrenbases in de kwadranten om ons heen.",
+  "no_bases": "Er zijn geen sterrenbases meer.",
+  "base_course": "Dichtstbijzijnde sterrenbasis: koers {course}, warp {warp}.",
+  "computer_none": "We hebben nog geen Krakonen gevonden. Probeer de langeafstandsscan.",
+  "computer_course": "De dichtstbijzijnde Krakonen die we kennen: koers {course}, warp {warp}.",
+  "fly_how": "Waarheen? Zeg bijvoorbeeld: koers 3 warp 1, of vlieg links.",
+  "blocked_star": "Er staat een ster in de weg – we stoppen ervoor.",
+  "blocked_base": "We stoppen voor de sterrenbasis.",
+  "blocked_krakon": "Er staat een Krakon in de weg – we stoppen.",
+  "edge": "Hier is de rand van het sterrenstelsel.",
+  "arrived": "Nieuw kwadrant.",
+  "moved": "We vlogen {steps}.",
+  "won": "Dat was de laatste Krakon! Het sterrenstelsel is veilig, met {days} dagen over. Goed gedaan, kapitein!",
+  "lost_destroyed": "De schilden faalden – de Emkay is verloren. Nog in het sterrenstelsel: {krakons}.",
+  "lost_time": "De tijd is om. Nog in het sterrenstelsel: {krakons}.",
+  "lost_stranded": "We hebben geen energie meer en drijven in de ruimte. Nog in het sterrenstelsel: {krakons}.",
+  "help": "Zeg: vlieg omhoog, of koers 3 warp 1 – warp 1 is één kwadrant, of zeg 3 vakjes. Schilden 500. Laser 300. Torpedo – of torpedo koers 2,5. Scan, langeafstandsscan, status, computer – voor de dichtstbijzijnde Krakonen – en dichtstbijzijnde basis.",
+  "unknown": "Kapitein? Zeg help voor de commando's.",
+  "decimal": ",",
+  "and": "en",
+  "hud_energy": "ENERGIE",
+  "hud_shields": "SCHILDEN",
+  "hud_torpedoes": "TORPEDO'S",
+  "hud_krakons": "KRAKONEN",
+  "hud_date": "STERRENDATUM",
+  "hud_days": "DAGEN",
+  "hud_galaxy": "STELSEL",
+  "hud_red": "ROOD ALARM",
+  "hud_green": "ALLES RUSTIG",
+  "hud_yellow": "WEINIG ENERGIE",
+  "hud_docked": "AANGEMEERD"
+ }
+}

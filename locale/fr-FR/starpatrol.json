@@ -1,0 +1,257 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "la patrouille des étoiles",
+  "patrouille des étoiles",
+  "le jeu de l'espace",
+  "jeu de l espace"
+ ],
+ "shields": [
+  "boucliers",
+  "bouclier",
+  "lève les boucliers",
+  "règle les boucliers"
+ ],
+ "torpedo": [
+  "torpille",
+  "torpilles",
+  "feu torpille",
+  "lance une torpille"
+ ],
+ "lasers": [
+  "laser",
+  "lasers",
+  "feu laser",
+  "tire au laser"
+ ],
+ "long_scan": [
+  "scan longue portée",
+  "scanner longue portée",
+  "scan lointain",
+  "scanne autour"
+ ],
+ "base": [
+  "base la plus proche",
+  "trouve une base",
+  "cap sur la base",
+  "où est la base",
+  "base stellaire"
+ ],
+ "computer": [
+  "ordinateur",
+  "où sont les krakons",
+  "où est le krakon",
+  "trouve les krakons",
+  "krakon le plus proche"
+ ],
+ "status": [
+  "état",
+  "rapport",
+  "comment ça va",
+  "énergie",
+  "combien d énergie"
+ ],
+ "scan": [
+  "scan",
+  "scanne",
+  "scan courte portée",
+  "regarde",
+  "où sommes nous",
+  "qu est ce qu il y a ici"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu est ce que je peux faire",
+  "commandes"
+ ],
+ "fly": [
+  "vole",
+  "navigue",
+  "pilote",
+  "va"
+ ],
+ "course": [
+  "cap",
+  "direction"
+ ],
+ "warp": [
+  "distorsion",
+  "warp",
+  "vitesse"
+ ],
+ "sectors": [
+  "cases",
+  "case",
+  "secteurs",
+  "secteur"
+ ],
+ "full": [
+  "plein",
+  "pleins",
+  "maximum",
+  "max",
+  "tout"
+ ],
+ "quit": [
+  "arrête le jeu",
+  "arrête de jouer",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "quitte le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "numbers": [
+  "un",
+  "deux",
+  "trois",
+  "quatre",
+  "cinq",
+  "six",
+  "sept",
+  "huit",
+  "neuf"
+ ],
+ "ways": {
+  "right": [
+   "droite",
+   "à droite"
+  ],
+  "up_right": [
+   "en haut à droite",
+   "haut droite",
+   "nord est"
+  ],
+  "up": [
+   "haut",
+   "en haut",
+   "nord"
+  ],
+  "up_left": [
+   "en haut à gauche",
+   "haut gauche",
+   "nord ouest"
+  ],
+  "left": [
+   "gauche",
+   "à gauche",
+   "ouest"
+  ],
+  "down_left": [
+   "en bas à gauche",
+   "bas gauche",
+   "sud ouest"
+  ],
+  "down": [
+   "bas",
+   "en bas",
+   "sud"
+  ],
+  "down_right": [
+   "en bas à droite",
+   "bas droite",
+   "sud est"
+  ]
+ },
+ "way": {
+  "right": "à droite",
+  "up_right": "en haut à droite",
+  "up": "en haut",
+  "up_left": "en haut à gauche",
+  "left": "à gauche",
+  "down_left": "en bas à gauche",
+  "down": "en bas",
+  "down_right": "en bas à droite"
+ },
+ "count": {
+  "K": [
+   "un Krakon",
+   "{n} Krakons",
+   "aucun Krakon"
+  ],
+  "B": [
+   "une base stellaire",
+   "{n} bases stellaires",
+   "aucune base"
+  ],
+  "*": [
+   "une étoile",
+   "{n} étoiles",
+   "aucune étoile"
+  ],
+  "S": [
+   "une case",
+   "{n} cases",
+   "aucune case"
+  ]
+ },
+ "say": {
+  "intro": "Capitaine sur la passerelle ! Les Krakons ont envahi notre galaxie. Tu commandes le vaisseau Emkay. Trouve-les et détruis-les tous avant que 40 jours ne passent. Vole avec un cap et une distorsion – cap 1 à droite, 3 en haut, 5 à gauche, 7 en bas – ou dis simplement vole en haut. Lève les boucliers, tire au laser et à la torpille, et amarre-toi à une base stellaire pour l'énergie. Dis aide pour les commandes.",
+  "welcome_back": "Bon retour sur la passerelle, capitaine.",
+  "bye": "Le journal de bord est enregistré. Dis joue à Star Patrol pour revenir sur la passerelle.",
+  "lost": "Dis joue à Star Patrol pour réessayer.",
+  "in_quadrant": "Nous sommes dans {name}. Ici : {what}.",
+  "krakon_at": "Un Krakon {where}.",
+  "base_at": "La base stellaire {where}.",
+  "bearing": "au cap {course}, à {steps}",
+  "red_alert": "Alerte rouge ! Boucliers à {shields}.",
+  "low_energy": "L'énergie est faible : {energy}.",
+  "docked": "Nous sommes amarrés à la base stellaire. Énergie et torpilles au maximum.",
+  "status": "Énergie {energy}, boucliers {shields}, torpilles {torpedoes}. Krakons restants : {krakons}. Jours restants : {days}. Date stellaire {date}.",
+  "shields_how": "Les boucliers sont à {shields}, énergie {energy}. Dis par exemple : boucliers 500.",
+  "shields_set": "Boucliers à {shields}. Il reste {energy} d'énergie.",
+  "bad_course": "Un cap est un nombre de 1 à 9 : 1 à droite, 3 en haut, 5 à gauche, 7 en bas.",
+  "no_torpedoes": "Nous n'avons plus de torpilles. Amarre-toi à une base stellaire.",
+  "no_target": "Il n'y a aucun Krakon dans ce quadrant.",
+  "no_clear_shot": "L'ordinateur ne trouve pas de tir dégagé – une étoile est dans le chemin. Déplace le vaisseau, ou utilise le laser.",
+  "torpedo_away": "Torpille lancée, cap {course} !",
+  "torpedo_krakon": "Touché ! Le vaisseau krakon explose.",
+  "torpedo_base": "Oh non – la torpille a touché notre propre base stellaire !",
+  "torpedo_star": "La torpille a disparu dans une étoile.",
+  "torpedo_missed": "Raté – la torpille est sortie du quadrant.",
+  "lasers_how": "Combien d'énergie pour le laser ? Nous avons {energy}. Dis par exemple : laser 300.",
+  "lasers_short": "Pas assez d'énergie pour ça. Nous avons {energy}.",
+  "laser_hit": "Tir laser : {hit}. Il reste {left} au Krakon.",
+  "laser_destroyed": "Tir laser : {hit} – le Krakon est détruit !",
+  "krakon_fires": "Un Krakon tire ! {hit} sur nos boucliers.",
+  "shields_left": "Boucliers à {shields}.",
+  "quadrant_clear": "Le quadrant est dégagé. Encore dans la galaxie : {krakons}.",
+  "long_scan_line": "{way} : {what}.",
+  "long_scan_empty": "Aucun Krakon et aucune base stellaire dans les quadrants autour de nous.",
+  "no_bases": "Il n'y a plus de bases stellaires.",
+  "base_course": "Base stellaire la plus proche : cap {course}, distorsion {warp}.",
+  "computer_none": "Nous n'avons pas encore trouvé de Krakons. Essaie le scan longue portée.",
+  "computer_course": "Les Krakons les plus proches que nous connaissons : cap {course}, distorsion {warp}.",
+  "fly_how": "Où aller ? Dis par exemple : cap 3 distorsion 1, ou vole à gauche.",
+  "blocked_star": "Une étoile est sur le chemin – nous nous arrêtons devant.",
+  "blocked_base": "Nous nous arrêtons devant la base stellaire.",
+  "blocked_krakon": "Un Krakon est sur le chemin – nous nous arrêtons.",
+  "edge": "Voici le bord de la galaxie.",
+  "arrived": "Nouveau quadrant.",
+  "moved": "Nous avons parcouru {steps}.",
+  "won": "C'était le dernier Krakon ! La galaxie est sauvée, avec {days} jours d'avance. Bravo, capitaine !",
+  "lost_destroyed": "Les boucliers ont lâché – l'Emkay est perdu. Encore dans la galaxie : {krakons}.",
+  "lost_time": "Le temps est écoulé. Encore dans la galaxie : {krakons}.",
+  "lost_stranded": "Plus d'énergie, nous dérivons dans l'espace. Encore dans la galaxie : {krakons}.",
+  "help": "Dis : vole en haut, ou cap 3 distorsion 1 – distorsion 1, c'est un quadrant, ou dis 3 cases. Boucliers 500. Laser 300. Torpille – ou torpille cap 2,5. Scan, scan longue portée, état, ordinateur – pour les Krakons les plus proches – et base la plus proche.",
+  "unknown": "Capitaine ? Dis aide pour les commandes.",
+  "decimal": ",",
+  "and": "et",
+  "hud_energy": "ÉNERGIE",
+  "hud_shields": "BOUCLIERS",
+  "hud_torpedoes": "TORPILLES",
+  "hud_krakons": "KRAKONS",
+  "hud_date": "DATE STELLAIRE",
+  "hud_days": "JOURS",
+  "hud_galaxy": "GALAXIE",
+  "hud_red": "ALERTE ROUGE",
+  "hud_green": "TOUT VA BIEN",
+  "hud_yellow": "ÉNERGIE FAIBLE",
+  "hud_docked": "AMARRÉ"
+ }
+}

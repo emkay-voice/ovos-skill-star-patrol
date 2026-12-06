@@ -1,0 +1,258 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "die sternenpatrouille",
+  "sternenpatrouille",
+  "das weltraumspiel",
+  "weltraumspiel"
+ ],
+ "shields": [
+  "schilde",
+  "schild",
+  "schutzschilde",
+  "schilde auf",
+  "setze die schilde"
+ ],
+ "torpedo": [
+  "torpedo",
+  "torpedos",
+  "feuer torpedo",
+  "torpedo los"
+ ],
+ "lasers": [
+  "laser",
+  "laserkanone",
+  "feuer laser",
+  "laser feuern"
+ ],
+ "long_scan": [
+  "langstreckenscan",
+  "langstreckenscanner",
+  "langer scan",
+  "scan ringsum"
+ ],
+ "base": [
+  "nächste basis",
+  "finde eine basis",
+  "kurs zur basis",
+  "wo ist die basis",
+  "sternenbasis"
+ ],
+ "computer": [
+  "computer",
+  "wo sind die krakonen",
+  "wo ist der krakone",
+  "finde krakonen",
+  "nächster krakone"
+ ],
+ "status": [
+  "status",
+  "bericht",
+  "wie läuft es",
+  "energie",
+  "wie viel energie"
+ ],
+ "scan": [
+  "scan",
+  "scanner",
+  "kurzstreckenscan",
+  "schau",
+  "wo sind wir",
+  "was ist hier"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was kann ich tun",
+  "befehle"
+ ],
+ "fly": [
+  "flieg",
+  "fliege",
+  "navigiere",
+  "steuere"
+ ],
+ "course": [
+  "kurs",
+  "richtung"
+ ],
+ "warp": [
+  "warp",
+  "warpfaktor",
+  "geschwindigkeit"
+ ],
+ "sectors": [
+  "felder",
+  "feld",
+  "sektoren",
+  "sektor"
+ ],
+ "full": [
+  "voll",
+  "volle",
+  "maximum",
+  "max",
+  "alles"
+ ],
+ "quit": [
+  "spiel beenden",
+  "hör auf zu spielen",
+  "ich will aufhören",
+  "pause machen",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "numbers": [
+  "eins",
+  "zwei",
+  "drei",
+  "vier",
+  "fünf",
+  "sechs",
+  "sieben",
+  "acht",
+  "neun"
+ ],
+ "ways": {
+  "right": [
+   "rechts",
+   "osten"
+  ],
+  "up_right": [
+   "oben rechts",
+   "rechts oben",
+   "nordosten"
+  ],
+  "up": [
+   "oben",
+   "hoch",
+   "rauf",
+   "norden"
+  ],
+  "up_left": [
+   "oben links",
+   "links oben",
+   "nordwesten"
+  ],
+  "left": [
+   "links",
+   "westen"
+  ],
+  "down_left": [
+   "unten links",
+   "links unten",
+   "südwesten"
+  ],
+  "down": [
+   "unten",
+   "runter",
+   "süden"
+  ],
+  "down_right": [
+   "unten rechts",
+   "rechts unten",
+   "südosten"
+  ]
+ },
+ "way": {
+  "right": "rechts",
+  "up_right": "oben rechts",
+  "up": "oben",
+  "up_left": "oben links",
+  "left": "links",
+  "down_left": "unten links",
+  "down": "unten",
+  "down_right": "unten rechts"
+ },
+ "count": {
+  "K": [
+   "ein Krakone",
+   "{n} Krakonen",
+   "keine Krakonen"
+  ],
+  "B": [
+   "eine Sternenbasis",
+   "{n} Sternenbasen",
+   "keine Sternenbasis"
+  ],
+  "*": [
+   "ein Stern",
+   "{n} Sterne",
+   "keine Sterne"
+  ],
+  "S": [
+   "ein Feld",
+   "{n} Felder",
+   "keine Felder"
+  ]
+ },
+ "say": {
+  "intro": "Kapitän auf die Brücke! Die Krakonen sind in unsere Galaxie eingedrungen. Du hast das Kommando über das Raumschiff Emkay. Finde sie und vernichte sie alle, bevor 40 Tage vergangen sind. Flieg mit Kurs und Warp – Kurs 1 ist rechts, 3 oben, 5 links, 7 unten – oder sag einfach flieg hoch. Fahr die Schilde hoch, feuer Laser und Torpedos, und docke an einer Sternenbasis an, um Energie zu tanken. Sag Hilfe für die Befehle.",
+  "welcome_back": "Willkommen zurück auf der Brücke, Kapitän.",
+  "bye": "Das Logbuch ist gespeichert. Sag spiel Star Patrol, um auf die Brücke zurückzukehren.",
+  "lost": "Sag spiel Star Patrol, um es nochmal zu versuchen.",
+  "in_quadrant": "Wir sind in {name}. Hier sind {what}.",
+  "krakon_at": "Ein Krakone {where}.",
+  "base_at": "Die Sternenbasis {where}.",
+  "bearing": "auf Kurs {course}, {steps} entfernt",
+  "red_alert": "Roter Alarm! Schilde bei {shields}.",
+  "low_energy": "Die Energie ist niedrig: {energy}.",
+  "docked": "Wir haben an der Sternenbasis angedockt. Energie und Torpedos sind voll.",
+  "status": "Energie {energy}, Schilde {shields}, Torpedos {torpedoes}. Krakonen übrig: {krakons}. Tage übrig: {days}. Sternzeit {date}.",
+  "shields_how": "Die Schilde stehen bei {shields}, Energie {energy}. Sag zum Beispiel: Schilde 500.",
+  "shields_set": "Schilde bei {shields}. Noch {energy} Energie.",
+  "bad_course": "Ein Kurs ist eine Zahl von 1 bis 9: 1 rechts, 3 oben, 5 links, 7 unten.",
+  "no_torpedoes": "Wir haben keine Torpedos mehr. Docke an einer Sternenbasis an.",
+  "no_target": "In diesem Quadranten sind keine Krakonen.",
+  "no_clear_shot": "Der Computer findet keine freie Schussbahn – ein Stern ist im Weg. Bewege das Schiff, oder nimm den Laser.",
+  "torpedo_away": "Torpedo abgefeuert, Kurs {course}!",
+  "torpedo_krakon": "Volltreffer! Das Krakonenschiff explodiert.",
+  "torpedo_base": "Oh nein – der Torpedo hat unsere eigene Sternenbasis getroffen!",
+  "torpedo_star": "Der Torpedo verschwand in einem Stern.",
+  "torpedo_missed": "Daneben – der Torpedo flog aus dem Quadranten.",
+  "lasers_how": "Wie viel Energie für den Laser? Wir haben {energy}. Sag zum Beispiel: Laser 300.",
+  "lasers_short": "Dafür reicht die Energie nicht. Wir haben {energy}.",
+  "laser_hit": "Lasertreffer: {hit}. Der Krakone hat noch {left}.",
+  "laser_destroyed": "Lasertreffer: {hit} – der Krakone ist vernichtet!",
+  "krakon_fires": "Ein Krakone feuert! {hit} auf unsere Schilde.",
+  "shields_left": "Schilde bei {shields}.",
+  "quadrant_clear": "Der Quadrant ist frei. Noch in der Galaxie: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Keine Krakonen und keine Sternenbasen in den Quadranten um uns herum.",
+  "no_bases": "Es gibt keine Sternenbasen mehr.",
+  "base_course": "Nächste Sternenbasis: Kurs {course}, Warp {warp}.",
+  "computer_none": "Wir haben noch keine Krakonen gefunden. Versuch den Langstreckenscan.",
+  "computer_course": "Die nächsten Krakonen, die wir kennen: Kurs {course}, Warp {warp}.",
+  "fly_how": "Wohin? Sag zum Beispiel: Kurs 3 Warp 1, oder flieg links.",
+  "blocked_star": "Ein Stern ist im Weg – wir halten davor an.",
+  "blocked_base": "Wir halten vor der Sternenbasis an.",
+  "blocked_krakon": "Ein Krakone ist im Weg – wir halten an.",
+  "edge": "Hier ist der Rand der Galaxie.",
+  "arrived": "Neuer Quadrant.",
+  "moved": "Wir sind {steps} geflogen.",
+  "won": "Das war der letzte Krakone! Die Galaxie ist sicher, und wir haben noch {days} Tage übrig. Gut gemacht, Kapitän!",
+  "lost_destroyed": "Die Schilde haben versagt – die Emkay ist verloren. Noch in der Galaxie: {krakons}.",
+  "lost_time": "Die Zeit ist um. Noch in der Galaxie: {krakons}.",
+  "lost_stranded": "Wir haben keine Energie mehr und treiben im All. Noch in der Galaxie: {krakons}.",
+  "help": "Sag: flieg hoch, oder Kurs 3 Warp 1 – Warp 1 ist ein Quadrant, oder sag 3 Felder. Schilde 500. Laser 300. Torpedo – oder Torpedo Kurs 2,5. Scan, Langstreckenscan, Status, Computer – für die nächsten Krakonen – und nächste Basis.",
+  "unknown": "Kapitän? Sag Hilfe für die Befehle.",
+  "decimal": ",",
+  "and": "und",
+  "hud_energy": "ENERGIE",
+  "hud_shields": "SCHILDE",
+  "hud_torpedoes": "TORPEDOS",
+  "hud_krakons": "KRAKONEN",
+  "hud_date": "STERNZEIT",
+  "hud_days": "TAGE",
+  "hud_galaxy": "GALAXIE",
+  "hud_red": "ROTER ALARM",
+  "hud_green": "ALLES RUHIG",
+  "hud_yellow": "WENIG ENERGIE",
+  "hud_docked": "ANGEDOCKT"
+ }
+}

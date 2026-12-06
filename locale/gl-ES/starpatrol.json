@@ -1,0 +1,255 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "a patrulla estelar",
+  "patrulla estelar",
+  "o xogo do espazo",
+  "xogo do espazo"
+ ],
+ "shields": [
+  "escudos",
+  "escudo",
+  "sube os escudos",
+  "pon os escudos"
+ ],
+ "torpedo": [
+  "torpedo",
+  "torpedos",
+  "lanza un torpedo",
+  "lume torpedo"
+ ],
+ "lasers": [
+  "láser",
+  "laser",
+  "dispara o láser",
+  "lume láser"
+ ],
+ "long_scan": [
+  "escáner de longo alcance",
+  "escaneo de longo alcance",
+  "escaneo longo",
+  "escanea arredor"
+ ],
+ "base": [
+  "base máis próxima",
+  "busca unha base",
+  "rumbo á base",
+  "onde está a base",
+  "base estelar"
+ ],
+ "computer": [
+  "ordenador",
+  "onde están os kracóns",
+  "onde está o kracón",
+  "busca kracóns",
+  "kracón máis próximo"
+ ],
+ "status": [
+  "estado",
+  "informe",
+  "como imos",
+  "enerxía",
+  "canta enerxía"
+ ],
+ "scan": [
+  "escanea",
+  "escáner",
+  "escaneo curto",
+  "mira",
+  "onde estamos",
+  "que hai aquí"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que podo facer",
+  "comandos"
+ ],
+ "fly": [
+  "voa",
+  "navega",
+  "pilota",
+  "vai"
+ ],
+ "course": [
+  "rumbo",
+  "dirección"
+ ],
+ "warp": [
+  "curvatura",
+  "warp",
+  "velocidade"
+ ],
+ "sectors": [
+  "casas",
+  "casa",
+  "sectores",
+  "sector"
+ ],
+ "full": [
+  "cheo",
+  "cheos",
+  "máximo",
+  "max",
+  "todo"
+ ],
+ "quit": [
+  "para o xogo",
+  "deixa de xogar",
+  "quero parar",
+  "pausa o xogo",
+  "sae do xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "partida nova"
+ ],
+ "numbers": [
+  "un",
+  "dous",
+  "tres",
+  "catro",
+  "cinco",
+  "seis",
+  "sete",
+  "oito",
+  "nove"
+ ],
+ "ways": {
+  "right": [
+   "dereita",
+   "á dereita"
+  ],
+  "up_right": [
+   "arriba á dereita",
+   "arriba dereita",
+   "nordeste"
+  ],
+  "up": [
+   "arriba",
+   "norte"
+  ],
+  "up_left": [
+   "arriba á esquerda",
+   "arriba esquerda",
+   "noroeste"
+  ],
+  "left": [
+   "esquerda",
+   "á esquerda",
+   "oeste"
+  ],
+  "down_left": [
+   "abaixo á esquerda",
+   "abaixo esquerda",
+   "suroeste"
+  ],
+  "down": [
+   "abaixo",
+   "sur"
+  ],
+  "down_right": [
+   "abaixo á dereita",
+   "abaixo dereita",
+   "sueste"
+  ]
+ },
+ "way": {
+  "right": "á dereita",
+  "up_right": "arriba á dereita",
+  "up": "arriba",
+  "up_left": "arriba á esquerda",
+  "left": "á esquerda",
+  "down_left": "abaixo á esquerda",
+  "down": "abaixo",
+  "down_right": "abaixo á dereita"
+ },
+ "count": {
+  "K": [
+   "un Kracón",
+   "{n} Kracóns",
+   "ningún Kracón"
+  ],
+  "B": [
+   "unha base estelar",
+   "{n} bases estelares",
+   "ningunha base"
+  ],
+  "*": [
+   "unha estrela",
+   "{n} estrelas",
+   "ningunha estrela"
+  ],
+  "S": [
+   "unha casa",
+   "{n} casas",
+   "ningunha casa"
+  ]
+ },
+ "say": {
+  "intro": "Capitán á ponte! Os Kracóns invadiron a nosa galaxia. Ti mandas a nave Emkay. Atópaos e destrúeos a todos antes de que pasen 40 días. Voa con rumbo e curvatura – rumbo 1 é á dereita, 3 arriba, 5 á esquerda, 7 abaixo – ou di simplemente voa arriba. Sube os escudos, dispara láser e torpedos, e atraca nunha base estelar para recargar enerxía. Di axuda para oír os comandos.",
+  "welcome_back": "Benvido de novo á ponte, capitán.",
+  "bye": "O diario de bordo está gardado. Di xoga a Star Patrol para volver á ponte.",
+  "lost": "Di xoga a Star Patrol para tentalo outra vez.",
+  "in_quadrant": "Estamos en {name}. Aquí hai {what}.",
+  "krakon_at": "Un Kracón {where}.",
+  "base_at": "A base estelar {where}.",
+  "bearing": "con rumbo {course}, a {steps}",
+  "red_alert": "Alerta vermella! Escudos a {shields}.",
+  "low_energy": "A enerxía está baixa: {energy}.",
+  "docked": "Estamos atracados na base estelar. Enerxía e torpedos ao máximo.",
+  "status": "Enerxía {energy}, escudos {shields}, torpedos {torpedoes}. Kracóns restantes: {krakons}. Días restantes: {days}. Data estelar {date}.",
+  "shields_how": "Os escudos están a {shields}, enerxía {energy}. Di por exemplo: escudos 500.",
+  "shields_set": "Escudos a {shields}. Quedan {energy} de enerxía.",
+  "bad_course": "Un rumbo é un número do 1 ao 9: 1 á dereita, 3 arriba, 5 á esquerda, 7 abaixo.",
+  "no_torpedoes": "Non nos quedan torpedos. Atraca nunha base estelar.",
+  "no_target": "Non hai Kracóns neste cuadrante.",
+  "no_clear_shot": "O ordenador non atopa un tiro libre – hai unha estrela no medio. Move a nave, ou usa o láser.",
+  "torpedo_away": "Torpedo lanzado, rumbo {course}!",
+  "torpedo_krakon": "Impacto! A nave kracón estoupa.",
+  "torpedo_base": "Ai non – o torpedo deu na nosa propia base estelar!",
+  "torpedo_star": "O torpedo desapareceu dentro dunha estrela.",
+  "torpedo_missed": "Fallado – o torpedo saíu do cuadrante.",
+  "lasers_how": "Canta enerxía para o láser? Temos {energy}. Di por exemplo: láser 300.",
+  "lasers_short": "Non hai enerxía abonda para iso. Temos {energy}.",
+  "laser_hit": "Impacto de láser: {hit}. Ao Kracón quédanlle {left}.",
+  "laser_destroyed": "Impacto de láser: {hit} – o Kracón está destruído!",
+  "krakon_fires": "Un Kracón dispara! {hit} nos nosos escudos.",
+  "shields_left": "Escudos a {shields}.",
+  "quadrant_clear": "O cuadrante está despexado. Quedan na galaxia: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Ningún Kracón e ningunha base estelar nos cuadrantes arredor.",
+  "no_bases": "Non quedan bases estelares.",
+  "base_course": "Base estelar máis próxima: rumbo {course}, curvatura {warp}.",
+  "computer_none": "Aínda non atopamos Kracóns. Proba o escáner de longo alcance.",
+  "computer_course": "Os Kracóns máis próximos que coñecemos: rumbo {course}, curvatura {warp}.",
+  "fly_how": "Cara a onde? Di por exemplo: rumbo 3 curvatura 1, ou voa á esquerda.",
+  "blocked_star": "Hai unha estrela no medio – parámonos diante.",
+  "blocked_base": "Parámonos diante da base estelar.",
+  "blocked_krakon": "Hai un Kracón no medio – parámonos.",
+  "edge": "Este é o bordo da galaxia.",
+  "arrived": "Novo cuadrante.",
+  "moved": "Avanzamos {steps}.",
+  "won": "Era o último Kracón! A galaxia está a salvo, con {days} días de sobra. Moi ben, capitán!",
+  "lost_destroyed": "Os escudos fallaron – a Emkay perdeuse. Quedan na galaxia: {krakons}.",
+  "lost_time": "Acabouse o tempo. Seguen na galaxia: {krakons}.",
+  "lost_stranded": "Quedamos sen enerxía e imos á deriva. Quedan na galaxia: {krakons}.",
+  "help": "Di: voa arriba, ou rumbo 3 curvatura 1 – curvatura 1 é un cuadrante, ou di 3 casas. Escudos 500. Láser 300. Torpedo – ou torpedo rumbo 2,5. Escanea, escáner de longo alcance, estado, ordenador – para os Kracóns máis próximos – e base máis próxima.",
+  "unknown": "Capitán? Di axuda para oír os comandos.",
+  "decimal": ",",
+  "and": "e",
+  "hud_energy": "ENERXÍA",
+  "hud_shields": "ESCUDOS",
+  "hud_torpedoes": "TORPEDOS",
+  "hud_krakons": "KRACÓNS",
+  "hud_date": "DATA ESTELAR",
+  "hud_days": "DÍAS",
+  "hud_galaxy": "GALAXIA",
+  "hud_red": "ALERTA VERMELLA",
+  "hud_green": "TODO TRANQUILO",
+  "hud_yellow": "POUCA ENERXÍA",
+  "hud_docked": "ATRACADOS"
+ }
+}

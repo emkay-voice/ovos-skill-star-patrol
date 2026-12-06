@@ -1,0 +1,259 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "the star patrol",
+  "the space game",
+  "space patrol"
+ ],
+ "shields": [
+  "shields",
+  "shield",
+  "raise shields",
+  "set shields"
+ ],
+ "torpedo": [
+  "torpedo",
+  "torpedoes",
+  "fire a torpedo",
+  "fire torpedo"
+ ],
+ "lasers": [
+  "lasers",
+  "laser",
+  "fire lasers",
+  "fire the lasers"
+ ],
+ "long_scan": [
+  "long range scan",
+  "long scan",
+  "long range scanner",
+  "scan around"
+ ],
+ "base": [
+  "nearest base",
+  "find a base",
+  "course to base",
+  "where is the base",
+  "starbase"
+ ],
+ "computer": [
+  "computer",
+  "where are the krakons",
+  "where is the krakon",
+  "find krakons",
+  "nearest krakon"
+ ],
+ "status": [
+  "status",
+  "report",
+  "how are we doing",
+  "energy",
+  "how much energy"
+ ],
+ "scan": [
+  "scan",
+  "short range scan",
+  "look",
+  "where are we",
+  "what's here",
+  "what is here"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what can i do",
+  "commands"
+ ],
+ "fly": [
+  "fly",
+  "go",
+  "warp",
+  "navigate",
+  "move",
+  "head"
+ ],
+ "course": [
+  "course",
+  "heading",
+  "direction"
+ ],
+ "warp": [
+  "warp",
+  "warp factor",
+  "speed"
+ ],
+ "sectors": [
+  "sectors",
+  "sector",
+  "squares",
+  "steps"
+ ],
+ "full": [
+  "full",
+  "maximum",
+  "max",
+  "all"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "numbers": [
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine"
+ ],
+ "ways": {
+  "right": [
+   "right",
+   "east"
+  ],
+  "up_right": [
+   "up right",
+   "up and right",
+   "northeast",
+   "north east"
+  ],
+  "up": [
+   "up",
+   "north"
+  ],
+  "up_left": [
+   "up left",
+   "up and left",
+   "northwest",
+   "north west"
+  ],
+  "left": [
+   "left",
+   "west"
+  ],
+  "down_left": [
+   "down left",
+   "down and left",
+   "southwest",
+   "south west"
+  ],
+  "down": [
+   "down",
+   "south"
+  ],
+  "down_right": [
+   "down right",
+   "down and right",
+   "southeast",
+   "south east"
+  ]
+ },
+ "way": {
+  "right": "to the right",
+  "up_right": "up to the right",
+  "up": "up",
+  "up_left": "up to the left",
+  "left": "to the left",
+  "down_left": "down to the left",
+  "down": "down",
+  "down_right": "down to the right"
+ },
+ "count": {
+  "K": [
+   "one Krakon",
+   "{n} Krakons",
+   "no Krakons"
+  ],
+  "B": [
+   "a starbase",
+   "{n} starbases",
+   "no starbase"
+  ],
+  "*": [
+   "one star",
+   "{n} stars",
+   "no stars"
+  ],
+  "S": [
+   "one sector",
+   "{n} sectors",
+   "no sectors"
+  ]
+ },
+ "say": {
+  "intro": "Captain on the bridge! The Krakons have come into our galaxy. You command the starship Emkay. Find them and destroy them all, before 40 days are gone. Fly with course and warp - course 1 is right, 3 up, 5 left, 7 down - or just say fly up. Raise the shields, fire lasers and torpedoes, and dock at a starbase for energy. Say help for the commands.",
+  "welcome_back": "Welcome back to the bridge, captain.",
+  "bye": "The log is saved. Say play Star Patrol to return to the bridge.",
+  "lost": "Say play Star Patrol to try again.",
+  "in_quadrant": "We are in {name}. Here: {what}.",
+  "krakon_at": "A Krakon {where}.",
+  "base_at": "The starbase {where}.",
+  "bearing": "at course {course}, {steps} away",
+  "red_alert": "Red alert! Shields at {shields}.",
+  "low_energy": "Energy is low: {energy}.",
+  "docked": "We are docked at the starbase. Energy and torpedoes are full.",
+  "status": "Energy {energy}, shields {shields}, torpedoes {torpedoes}. Krakons left: {krakons}. Days left: {days}. Stardate {date}.",
+  "shields_how": "Shields are at {shields}, energy {energy}. Say for example: shields 500.",
+  "shields_set": "Shields at {shields}. {energy} energy left.",
+  "bad_course": "A course is a number from 1 to 9: 1 right, 3 up, 5 left, 7 down.",
+  "no_torpedoes": "We have no torpedoes left. Dock at a starbase.",
+  "no_target": "There are no Krakons in this quadrant.",
+  "no_clear_shot": "The computer finds no clear shot - a star is in the way. Move, or use the lasers.",
+  "torpedo_away": "Torpedo away, course {course}!",
+  "torpedo_krakon": "Hit! The Krakon ship explodes.",
+  "torpedo_base": "Oh no - the torpedo hit our own starbase!",
+  "torpedo_star": "The torpedo vanished into a star.",
+  "torpedo_missed": "Missed - the torpedo flew out of the quadrant.",
+  "lasers_how": "How much energy for the lasers? We have {energy}. Say for example: lasers 300.",
+  "lasers_short": "Not enough energy for that. We have {energy}.",
+  "laser_hit": "Laser hit: {hit}. The Krakon has {left} left.",
+  "laser_destroyed": "Laser hit: {hit} - the Krakon is destroyed!",
+  "krakon_fires": "A Krakon fires! {hit} on our shields.",
+  "shields_left": "Shields at {shields}.",
+  "quadrant_clear": "The quadrant is clear. Left in the galaxy: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "No Krakons and no starbases in the quadrants around us.",
+  "no_bases": "There are no starbases left.",
+  "base_course": "The nearest starbase: course {course}, warp {warp}.",
+  "computer_none": "No Krakons found yet. Try a long range scan.",
+  "computer_course": "The nearest Krakons we know of: course {course}, warp {warp}.",
+  "fly_how": "Where to? Say for example: course 3 warp 1, or fly left.",
+  "blocked_star": "A star is in the way - we stop in front of it.",
+  "blocked_base": "We stop in front of the starbase.",
+  "blocked_krakon": "A Krakon is in the way - we stop.",
+  "edge": "This is the edge of the galaxy.",
+  "arrived": "New quadrant.",
+  "moved": "We moved {steps}.",
+  "won": "That was the last Krakon! The galaxy is safe, with {days} days to spare. Well done, captain!",
+  "lost_destroyed": "The shields failed - the Emkay is lost. Left in the galaxy: {krakons}.",
+  "lost_time": "Time is up. Still in the galaxy: {krakons}.",
+  "lost_stranded": "We are out of energy, drifting in space. Left in the galaxy: {krakons}.",
+  "help": "Say: fly up, or course 3 warp 1 - warp 1 is one quadrant, or say 3 sectors. Shields 500. Lasers 300. Torpedo - or torpedo course 2.5. Scan, long range scan, status, computer - for the nearest Krakons - and nearest base.",
+  "unknown": "Captain? Say help for the commands.",
+  "decimal": ".",
+  "and": "and",
+  "hud_energy": "ENERGY",
+  "hud_shields": "SHIELDS",
+  "hud_torpedoes": "TORPEDOES",
+  "hud_krakons": "KRAKONS",
+  "hud_date": "STARDATE",
+  "hud_days": "DAYS",
+  "hud_galaxy": "GALAXY",
+  "hud_red": "RED ALERT",
+  "hud_green": "ALL CLEAR",
+  "hud_yellow": "LOW ENERGY",
+  "hud_docked": "DOCKED"
+ }
+}

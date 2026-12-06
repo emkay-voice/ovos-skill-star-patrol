@@ -1,0 +1,258 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "stjärnpatrullen",
+  "rymdspelet",
+  "rymdpatrullen"
+ ],
+ "shields": [
+  "sköld",
+  "sköldar",
+  "sköldarna",
+  "sätt sköldarna"
+ ],
+ "torpedo": [
+  "torped",
+  "torpeder",
+  "avfyra torped",
+  "skjut torped"
+ ],
+ "lasers": [
+  "laser",
+  "lasrar",
+  "lasern",
+  "skjut med laser",
+  "avfyra laser"
+ ],
+ "long_scan": [
+  "långdistansskanner",
+  "lång skanning",
+  "långdistans skanning",
+  "skanna runt"
+ ],
+ "base": [
+  "närmaste bas",
+  "hitta en bas",
+  "kurs till basen",
+  "var är basen",
+  "stjärnbas"
+ ],
+ "computer": [
+  "dator",
+  "datorn",
+  "var är krakonerna",
+  "var är krakonen",
+  "hitta krakoner",
+  "närmaste krakon"
+ ],
+ "status": [
+  "status",
+  "rapport",
+  "hur går det",
+  "energi",
+  "hur mycket energi"
+ ],
+ "scan": [
+  "skanna",
+  "skanner",
+  "kort skanning",
+  "titta",
+  "var är vi",
+  "vad finns här"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad kan jag göra",
+  "kommandon"
+ ],
+ "fly": [
+  "flyg",
+  "navigera",
+  "styr",
+  "kör"
+ ],
+ "course": [
+  "kurs",
+  "riktning"
+ ],
+ "warp": [
+  "warp",
+  "warpfaktor",
+  "fart"
+ ],
+ "sectors": [
+  "rutor",
+  "ruta",
+  "sektorer",
+  "sektor"
+ ],
+ "full": [
+  "full",
+  "fulla",
+  "max",
+  "maximum",
+  "allt"
+ ],
+ "quit": [
+  "stoppa spelet",
+  "sluta spela",
+  "jag vill sluta",
+  "pausa spelet",
+  "avsluta spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "numbers": [
+  "ett",
+  "två",
+  "tre",
+  "fyra",
+  "fem",
+  "sex",
+  "sju",
+  "åtta",
+  "nio"
+ ],
+ "ways": {
+  "right": [
+   "höger",
+   "öster"
+  ],
+  "up_right": [
+   "upp till höger",
+   "upp och till höger",
+   "nordost"
+  ],
+  "up": [
+   "upp",
+   "uppåt",
+   "norr"
+  ],
+  "up_left": [
+   "upp till vänster",
+   "upp och till vänster",
+   "nordväst"
+  ],
+  "left": [
+   "vänster",
+   "väster"
+  ],
+  "down_left": [
+   "ner till vänster",
+   "ner och till vänster",
+   "sydväst"
+  ],
+  "down": [
+   "ner",
+   "ned",
+   "neråt",
+   "söder"
+  ],
+  "down_right": [
+   "ner till höger",
+   "ner och till höger",
+   "sydost"
+  ]
+ },
+ "way": {
+  "right": "åt höger",
+  "up_right": "upp till höger",
+  "up": "upp",
+  "up_left": "upp till vänster",
+  "left": "åt vänster",
+  "down_left": "ner till vänster",
+  "down": "ner",
+  "down_right": "ner till höger"
+ },
+ "count": {
+  "K": [
+   "en krakon",
+   "{n} krakoner",
+   "inga krakoner"
+  ],
+  "B": [
+   "en stjärnbas",
+   "{n} stjärnbaser",
+   "ingen stjärnbas"
+  ],
+  "*": [
+   "en stjärna",
+   "{n} stjärnor",
+   "inga stjärnor"
+  ],
+  "S": [
+   "en ruta",
+   "{n} rutor",
+   "inga rutor"
+  ]
+ },
+ "say": {
+  "intro": "Kapten på bryggan! Krakonerna har kommit in i vår galax. Du har befälet över rymdskeppet Emkay. Hitta dem och förstör allihop innan 40 dagar har gått. Flyg med kurs och warp – kurs 1 är åt höger, 3 upp, 5 åt vänster, 7 ner – eller säg bara flyg upp. Höj sköldarna, skjut med laser och torpeder, och docka vid en stjärnbas för energi. Säg hjälp för att höra kommandona.",
+  "welcome_back": "Välkommen tillbaka till bryggan, kapten.",
+  "bye": "Loggboken är sparad. Säg spela Star Patrol för att komma tillbaka till bryggan.",
+  "lost": "Säg spela Star Patrol för att försöka igen.",
+  "in_quadrant": "Vi är i {name}. Här finns {what}.",
+  "krakon_at": "En krakon {where}.",
+  "base_at": "Stjärnbasen {where}.",
+  "bearing": "på kurs {course}, {steps} bort",
+  "red_alert": "Rött larm! Sköldarna står på {shields}.",
+  "low_energy": "Energin är låg: {energy}.",
+  "docked": "Vi har dockat vid stjärnbasen. Energi och torpeder är påfyllda.",
+  "status": "Energi {energy}, sköldar {shields}, torpeder {torpedoes}. Krakoner kvar: {krakons}. Dagar kvar: {days}. Stjärndatum {date}.",
+  "shields_how": "Sköldarna står på {shields}, energi {energy}. Säg till exempel: sköld 500.",
+  "shields_set": "Sköldarna står på {shields}. {energy} energi kvar.",
+  "bad_course": "En kurs är ett tal från 1 till 9: 1 åt höger, 3 upp, 5 åt vänster, 7 ner.",
+  "no_torpedoes": "Vi har inga torpeder kvar. Docka vid en stjärnbas.",
+  "no_target": "Det finns inga krakoner i den här kvadranten.",
+  "no_clear_shot": "Datorn hittar inget fritt skott – en stjärna är i vägen. Flytta skeppet, eller använd lasern.",
+  "torpedo_away": "Torped avfyrad, kurs {course}!",
+  "torpedo_krakon": "Fullträff! Krakonskeppet exploderar.",
+  "torpedo_base": "Åh nej – torpeden träffade vår egen stjärnbas!",
+  "torpedo_star": "Torpeden försvann in i en stjärna.",
+  "torpedo_missed": "Miss – torpeden flög ut ur kvadranten.",
+  "lasers_how": "Hur mycket energi till lasern? Vi har {energy}. Säg till exempel: laser 300.",
+  "lasers_short": "Det finns inte tillräckligt med energi. Vi har {energy}.",
+  "laser_hit": "Lasern träffar: {hit}. Krakonen har {left} kvar.",
+  "laser_destroyed": "Lasern träffar: {hit} – krakonen är förstörd!",
+  "krakon_fires": "En krakon skjuter! {hit} på våra sköldar.",
+  "shields_left": "Sköldarna står på {shields}.",
+  "quadrant_clear": "Kvadranten är rensad. Kvar i galaxen: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Inga krakoner och inga stjärnbaser i kvadranterna runt oss.",
+  "no_bases": "Det finns inga stjärnbaser kvar.",
+  "base_course": "Närmaste stjärnbas: kurs {course}, warp {warp}.",
+  "computer_none": "Vi har inte hittat några krakoner än. Prova långdistansskannern.",
+  "computer_course": "De närmaste krakonerna vi känner till: kurs {course}, warp {warp}.",
+  "fly_how": "Vart? Säg till exempel: kurs 3 warp 1, eller flyg åt vänster.",
+  "blocked_star": "En stjärna är i vägen – vi stannar framför den.",
+  "blocked_base": "Vi stannar framför stjärnbasen.",
+  "blocked_krakon": "En krakon är i vägen – vi stannar.",
+  "edge": "Här är galaxens kant.",
+  "arrived": "Ny kvadrant.",
+  "moved": "Vi flög {steps}.",
+  "won": "Det var den sista krakonen! Galaxen är säker, och vi har {days} dagar över. Bra jobbat, kapten!",
+  "lost_destroyed": "Sköldarna sviktade – Emkay är förlorad. Kvar i galaxen: {krakons}.",
+  "lost_time": "Tiden är ute. Fortfarande i galaxen: {krakons}.",
+  "lost_stranded": "Energin är slut och vi driver i rymden. Kvar i galaxen: {krakons}.",
+  "help": "Säg: flyg upp, eller kurs 3 warp 1 – warp 1 är en kvadrant, eller säg 3 rutor. Sköld 500. Laser 300. Torped – eller torped kurs 2,5. Skanna, långdistansskanner, status, dator – för de närmaste krakonerna – och närmaste bas.",
+  "unknown": "Kapten? Säg hjälp för att höra kommandona.",
+  "decimal": ",",
+  "and": "och",
+  "hud_energy": "ENERGI",
+  "hud_shields": "SKÖLDAR",
+  "hud_torpedoes": "TORPEDER",
+  "hud_krakons": "KRAKONER",
+  "hud_date": "STJÄRNDATUM",
+  "hud_days": "DAGAR",
+  "hud_galaxy": "GALAX",
+  "hud_red": "RÖTT LARM",
+  "hud_green": "ALLT LUGNT",
+  "hud_yellow": "LÅG ENERGI",
+  "hud_docked": "DOCKAD"
+ }
+}

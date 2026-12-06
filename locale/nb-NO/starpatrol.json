@@ -1,0 +1,257 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "stjernepatruljen",
+  "romspillet",
+  "rompatruljen"
+ ],
+ "shields": [
+  "skjold",
+  "skjoldene",
+  "sett skjold",
+  "sett skjoldene"
+ ],
+ "torpedo": [
+  "torpedo",
+  "torpedoer",
+  "avfyr torpedo",
+  "skyt torpedo"
+ ],
+ "lasers": [
+  "laser",
+  "lasere",
+  "laseren",
+  "skyt med laser",
+  "avfyr laser"
+ ],
+ "long_scan": [
+  "langtrekkende skanner",
+  "lang skanning",
+  "langdistanse skanner",
+  "skann rundt"
+ ],
+ "base": [
+  "nærmeste base",
+  "finn en base",
+  "kurs til basen",
+  "hvor er basen",
+  "stjernebase"
+ ],
+ "computer": [
+  "datamaskin",
+  "computer",
+  "hvor er krakonene",
+  "hvor er krakonen",
+  "finn krakoner",
+  "nærmeste krakon"
+ ],
+ "status": [
+  "status",
+  "rapport",
+  "hvordan går det",
+  "energi",
+  "hvor mye energi"
+ ],
+ "scan": [
+  "skann",
+  "skanner",
+  "kort skanning",
+  "se",
+  "hvor er vi",
+  "hva er her"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva kan jeg gjøre",
+  "kommandoer"
+ ],
+ "fly": [
+  "fly",
+  "naviger",
+  "styr",
+  "kjør"
+ ],
+ "course": [
+  "kurs",
+  "retning"
+ ],
+ "warp": [
+  "warp",
+  "warpfaktor",
+  "fart"
+ ],
+ "sectors": [
+  "felter",
+  "felt",
+  "sektorer",
+  "sektor"
+ ],
+ "full": [
+  "full",
+  "fulle",
+  "maks",
+  "maksimum",
+  "alt"
+ ],
+ "quit": [
+  "stopp spillet",
+  "slutt å spille",
+  "jeg vil stoppe",
+  "ta pause",
+  "avslutt spillet"
+ ],
+ "restart": [
+  "start på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "numbers": [
+  "en",
+  "to",
+  "tre",
+  "fire",
+  "fem",
+  "seks",
+  "sju",
+  "åtte",
+  "ni"
+ ],
+ "ways": {
+  "right": [
+   "høyre",
+   "øst"
+  ],
+  "up_right": [
+   "opp til høyre",
+   "opp og til høyre",
+   "nordøst"
+  ],
+  "up": [
+   "opp",
+   "oppover",
+   "nord"
+  ],
+  "up_left": [
+   "opp til venstre",
+   "opp og til venstre",
+   "nordvest"
+  ],
+  "left": [
+   "venstre",
+   "vest"
+  ],
+  "down_left": [
+   "ned til venstre",
+   "ned og til venstre",
+   "sørvest"
+  ],
+  "down": [
+   "ned",
+   "nedover",
+   "sør"
+  ],
+  "down_right": [
+   "ned til høyre",
+   "ned og til høyre",
+   "sørøst"
+  ]
+ },
+ "way": {
+  "right": "til høyre",
+  "up_right": "opp til høyre",
+  "up": "opp",
+  "up_left": "opp til venstre",
+  "left": "til venstre",
+  "down_left": "ned til venstre",
+  "down": "ned",
+  "down_right": "ned til høyre"
+ },
+ "count": {
+  "K": [
+   "en krakon",
+   "{n} krakoner",
+   "ingen krakoner"
+  ],
+  "B": [
+   "en stjernebase",
+   "{n} stjernebaser",
+   "ingen stjernebase"
+  ],
+  "*": [
+   "en stjerne",
+   "{n} stjerner",
+   "ingen stjerner"
+  ],
+  "S": [
+   "ett felt",
+   "{n} felter",
+   "ingen felter"
+  ]
+ },
+ "say": {
+  "intro": "Kaptein på broen! Krakonene har kommet inn i galaksen vår. Du har kommandoen over romskipet Emkay. Finn dem og ødelegg alle sammen før det har gått 40 dager. Fly med kurs og warp – kurs 1 er til høyre, 3 opp, 5 til venstre, 7 ned – eller si bare fly opp. Sett opp skjoldene, skyt med laser og torpedoer, og legg til ved en stjernebase for å få energi. Si hjelp for å høre kommandoene.",
+  "welcome_back": "Velkommen tilbake på broen, kaptein.",
+  "bye": "Loggen er lagret. Si spill Star Patrol for å komme tilbake til broen.",
+  "lost": "Si spill Star Patrol for å prøve igjen.",
+  "in_quadrant": "Vi er i {name}. Her er {what}.",
+  "krakon_at": "En krakon {where}.",
+  "base_at": "Stjernebasen {where}.",
+  "bearing": "på kurs {course}, {steps} unna",
+  "red_alert": "Rød alarm! Skjoldene står på {shields}.",
+  "low_energy": "Energien er lav: {energy}.",
+  "docked": "Vi ligger til ved stjernebasen. Energi og torpedoer er fylt opp.",
+  "status": "Energi {energy}, skjold {shields}, torpedoer {torpedoes}. Krakoner igjen: {krakons}. Dager igjen: {days}. Stjernedato {date}.",
+  "shields_how": "Skjoldene står på {shields}, energi {energy}. Si for eksempel: skjold 500.",
+  "shields_set": "Skjoldene står på {shields}. {energy} energi igjen.",
+  "bad_course": "En kurs er et tall fra 1 til 9: 1 til høyre, 3 opp, 5 til venstre, 7 ned.",
+  "no_torpedoes": "Vi har ikke flere torpedoer. Legg til ved en stjernebase.",
+  "no_target": "Det er ingen krakoner i denne kvadranten.",
+  "no_clear_shot": "Datamaskinen finner ikke noe fritt skudd – en stjerne er i veien. Flytt skipet, eller bruk laseren.",
+  "torpedo_away": "Torpedo avfyrt, kurs {course}!",
+  "torpedo_krakon": "Fulltreffer! Krakonskipet eksploderer.",
+  "torpedo_base": "Å nei – torpedoen traff vår egen stjernebase!",
+  "torpedo_star": "Torpedoen forsvant inn i en stjerne.",
+  "torpedo_missed": "Bom – torpedoen fløy ut av kvadranten.",
+  "lasers_how": "Hvor mye energi til laseren? Vi har {energy}. Si for eksempel: laser 300.",
+  "lasers_short": "Det er ikke nok energi til det. Vi har {energy}.",
+  "laser_hit": "Laseren treffer: {hit}. Krakonen har {left} igjen.",
+  "laser_destroyed": "Laseren treffer: {hit} – krakonen er ødelagt!",
+  "krakon_fires": "En krakon skyter! {hit} på skjoldene våre.",
+  "shields_left": "Skjoldene står på {shields}.",
+  "quadrant_clear": "Kvadranten er ryddet. Igjen i galaksen: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Ingen krakoner og ingen stjernebaser i kvadrantene rundt oss.",
+  "no_bases": "Det er ingen stjernebaser igjen.",
+  "base_course": "Nærmeste stjernebase: kurs {course}, warp {warp}.",
+  "computer_none": "Vi har ikke funnet noen krakoner ennå. Prøv den langtrekkende skanneren.",
+  "computer_course": "De nærmeste krakonene vi kjenner til: kurs {course}, warp {warp}.",
+  "fly_how": "Hvor hen? Si for eksempel: kurs 3 warp 1, eller fly til venstre.",
+  "blocked_star": "En stjerne er i veien – vi stopper foran den.",
+  "blocked_base": "Vi stopper foran stjernebasen.",
+  "blocked_krakon": "En krakon er i veien – vi stopper.",
+  "edge": "Her er kanten av galaksen.",
+  "arrived": "Ny kvadrant.",
+  "moved": "Vi fløy {steps}.",
+  "won": "Det var den siste krakonen! Galaksen er trygg, og vi har {days} dager til overs. Godt gjort, kaptein!",
+  "lost_destroyed": "Skjoldene sviktet – Emkay er tapt. Igjen i galaksen: {krakons}.",
+  "lost_time": "Tiden er ute. Fortsatt i galaksen: {krakons}.",
+  "lost_stranded": "Vi er tomme for energi og driver i rommet. Igjen i galaksen: {krakons}.",
+  "help": "Si: fly opp, eller kurs 3 warp 1 – warp 1 er en kvadrant, eller si 3 felter. Skjold 500. Laser 300. Torpedo – eller torpedo kurs 2,5. Skann, langtrekkende skanner, status, datamaskin – for de nærmeste krakonene – og nærmeste base.",
+  "unknown": "Kaptein? Si hjelp for å høre kommandoene.",
+  "decimal": ",",
+  "and": "og",
+  "hud_energy": "ENERGI",
+  "hud_shields": "SKJOLD",
+  "hud_torpedoes": "TORPEDOER",
+  "hud_krakons": "KRAKONER",
+  "hud_date": "STJERNEDATO",
+  "hud_days": "DAGER",
+  "hud_galaxy": "GALAKSE",
+  "hud_red": "RØD ALARM",
+  "hud_green": "ALT ROLIG",
+  "hud_yellow": "LAV ENERGI",
+  "hud_docked": "LAGT TIL"
+ }
+}

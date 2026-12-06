@@ -1,0 +1,257 @@
+{
+ "title": "Star Patrol",
+ "names": [
+  "star patrol",
+  "la pattuglia stellare",
+  "pattuglia stellare",
+  "il gioco dello spazio",
+  "gioco dello spazio"
+ ],
+ "shields": [
+  "scudi",
+  "scudo",
+  "alza gli scudi",
+  "imposta gli scudi"
+ ],
+ "torpedo": [
+  "siluro",
+  "siluri",
+  "lancia un siluro",
+  "fuoco siluro"
+ ],
+ "lasers": [
+  "laser",
+  "spara il laser",
+  "fuoco laser"
+ ],
+ "long_scan": [
+  "scansione a lungo raggio",
+  "scanner a lungo raggio",
+  "scansione lunga",
+  "scansiona intorno"
+ ],
+ "base": [
+  "base più vicina",
+  "trova una base",
+  "rotta per la base",
+  "dov è la base",
+  "base stellare"
+ ],
+ "computer": [
+  "computer",
+  "dove sono i kraconi",
+  "dov è il kracone",
+  "trova i kraconi",
+  "kracone più vicino"
+ ],
+ "status": [
+  "stato",
+  "rapporto",
+  "come andiamo",
+  "energia",
+  "quanta energia"
+ ],
+ "scan": [
+  "scansione",
+  "scansiona",
+  "scanner",
+  "guarda",
+  "dove siamo",
+  "cosa c è qui"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa posso fare",
+  "comandi"
+ ],
+ "fly": [
+  "vola",
+  "naviga",
+  "pilota",
+  "vai"
+ ],
+ "course": [
+  "rotta",
+  "direzione"
+ ],
+ "warp": [
+  "curvatura",
+  "warp",
+  "velocità"
+ ],
+ "sectors": [
+  "caselle",
+  "casella",
+  "settori",
+  "settore"
+ ],
+ "full": [
+  "pieno",
+  "pieni",
+  "massimo",
+  "max",
+  "tutto"
+ ],
+ "quit": [
+  "ferma il gioco",
+  "smetti di giocare",
+  "voglio smettere",
+  "metti in pausa",
+  "esci dal gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall inizio",
+  "nuova partita"
+ ],
+ "numbers": [
+  "uno",
+  "due",
+  "tre",
+  "quattro",
+  "cinque",
+  "sei",
+  "sette",
+  "otto",
+  "nove"
+ ],
+ "ways": {
+  "right": [
+   "destra",
+   "a destra",
+   "est"
+  ],
+  "up_right": [
+   "in alto a destra",
+   "su a destra",
+   "nord est"
+  ],
+  "up": [
+   "su",
+   "in alto",
+   "nord"
+  ],
+  "up_left": [
+   "in alto a sinistra",
+   "su a sinistra",
+   "nord ovest"
+  ],
+  "left": [
+   "sinistra",
+   "a sinistra",
+   "ovest"
+  ],
+  "down_left": [
+   "in basso a sinistra",
+   "giù a sinistra",
+   "sud ovest"
+  ],
+  "down": [
+   "giù",
+   "in basso",
+   "sud"
+  ],
+  "down_right": [
+   "in basso a destra",
+   "giù a destra",
+   "sud est"
+  ]
+ },
+ "way": {
+  "right": "a destra",
+  "up_right": "in alto a destra",
+  "up": "in alto",
+  "up_left": "in alto a sinistra",
+  "left": "a sinistra",
+  "down_left": "in basso a sinistra",
+  "down": "in basso",
+  "down_right": "in basso a destra"
+ },
+ "count": {
+  "K": [
+   "un Kracone",
+   "{n} Kraconi",
+   "nessun Kracone"
+  ],
+  "B": [
+   "una base stellare",
+   "{n} basi stellari",
+   "nessuna base"
+  ],
+  "*": [
+   "una stella",
+   "{n} stelle",
+   "nessuna stella"
+  ],
+  "S": [
+   "una casella",
+   "{n} caselle",
+   "nessuna casella"
+  ]
+ },
+ "say": {
+  "intro": "Capitano sul ponte! I Kraconi sono entrati nella nostra galassia. Tu comandi l'astronave Emkay. Trovali e distruggili tutti prima che passino 40 giorni. Vola con rotta e curvatura – rotta 1 è a destra, 3 in alto, 5 a sinistra, 7 in basso – o di' semplicemente vola su. Alza gli scudi, spara laser e siluri, e attracca a una base stellare per l'energia. Di' aiuto per i comandi.",
+  "welcome_back": "Bentornato sul ponte, capitano.",
+  "bye": "Il diario di bordo è salvato. Di' gioca a Star Patrol per tornare sul ponte.",
+  "lost": "Di' gioca a Star Patrol per riprovare.",
+  "in_quadrant": "Siamo in {name}. Qui: {what}.",
+  "krakon_at": "Un Kracone {where}.",
+  "base_at": "La base stellare {where}.",
+  "bearing": "con rotta {course}, a {steps}",
+  "red_alert": "Allarme rosso! Scudi a {shields}.",
+  "low_energy": "L'energia è bassa: {energy}.",
+  "docked": "Siamo attraccati alla base stellare. Energia e siluri al massimo.",
+  "status": "Energia {energy}, scudi {shields}, siluri {torpedoes}. Kraconi rimasti: {krakons}. Giorni rimasti: {days}. Data stellare {date}.",
+  "shields_how": "Gli scudi sono a {shields}, energia {energy}. Di' per esempio: scudi 500.",
+  "shields_set": "Scudi a {shields}. Restano {energy} di energia.",
+  "bad_course": "Una rotta è un numero da 1 a 9: 1 a destra, 3 in alto, 5 a sinistra, 7 in basso.",
+  "no_torpedoes": "Non abbiamo più siluri. Attracca a una base stellare.",
+  "no_target": "Non ci sono Kraconi in questo quadrante.",
+  "no_clear_shot": "Il computer non trova un tiro libero – c'è una stella in mezzo. Sposta la nave, o usa il laser.",
+  "torpedo_away": "Siluro lanciato, rotta {course}!",
+  "torpedo_krakon": "Colpito! La nave kracone esplode.",
+  "torpedo_base": "Oh no – il siluro ha colpito la nostra base stellare!",
+  "torpedo_star": "Il siluro è sparito dentro una stella.",
+  "torpedo_missed": "Mancato – il siluro è uscito dal quadrante.",
+  "lasers_how": "Quanta energia per il laser? Ne abbiamo {energy}. Di' per esempio: laser 300.",
+  "lasers_short": "Non c'è abbastanza energia. Ne abbiamo {energy}.",
+  "laser_hit": "Colpo di laser: {hit}. Al Kracone restano {left}.",
+  "laser_destroyed": "Colpo di laser: {hit} – il Kracone è distrutto!",
+  "krakon_fires": "Un Kracone spara! {hit} sui nostri scudi.",
+  "shields_left": "Scudi a {shields}.",
+  "quadrant_clear": "Il quadrante è libero. Ancora nella galassia: {krakons}.",
+  "long_scan_line": "{way}: {what}.",
+  "long_scan_empty": "Nessun Kracone e nessuna base stellare nei quadranti intorno a noi.",
+  "no_bases": "Non ci sono più basi stellari.",
+  "base_course": "Base stellare più vicina: rotta {course}, curvatura {warp}.",
+  "computer_none": "Non abbiamo ancora trovato Kraconi. Prova la scansione a lungo raggio.",
+  "computer_course": "I Kraconi più vicini che conosciamo: rotta {course}, curvatura {warp}.",
+  "fly_how": "Dove? Di' per esempio: rotta 3 curvatura 1, oppure vola a sinistra.",
+  "blocked_star": "C'è una stella in mezzo – ci fermiamo davanti.",
+  "blocked_base": "Ci fermiamo davanti alla base stellare.",
+  "blocked_krakon": "C'è un Kracone in mezzo – ci fermiamo.",
+  "edge": "Questo è il bordo della galassia.",
+  "arrived": "Nuovo quadrante.",
+  "moved": "Abbiamo percorso {steps}.",
+  "won": "Era l'ultimo Kracone! La galassia è salva, con {days} giorni di anticipo. Bravo, capitano!",
+  "lost_destroyed": "Gli scudi hanno ceduto – l'Emkay è perduta. Ancora nella galassia: {krakons}.",
+  "lost_time": "Il tempo è scaduto. Ancora nella galassia: {krakons}.",
+  "lost_stranded": "Siamo senza energia e andiamo alla deriva. Ancora nella galassia: {krakons}.",
+  "help": "Di': vola su, oppure rotta 3 curvatura 1 – curvatura 1 è un quadrante, oppure di' 3 caselle. Scudi 500. Laser 300. Siluro – oppure siluro rotta 2,5. Scansione, scansione a lungo raggio, stato, computer – per i Kraconi più vicini – e base più vicina.",
+  "unknown": "Capitano? Di' aiuto per i comandi.",
+  "decimal": ",",
+  "and": "e",
+  "hud_energy": "ENERGIA",
+  "hud_shields": "SCUDI",
+  "hud_torpedoes": "SILURI",
+  "hud_krakons": "KRACONI",
+  "hud_date": "DATA STELLARE",
+  "hud_days": "GIORNI",
+  "hud_galaxy": "GALASSIA",
+  "hud_red": "ALLARME ROSSO",
+  "hud_green": "TUTTO CALMO",
+  "hud_yellow": "POCA ENERGIA",
+  "hud_docked": "ATTRACCATI"
+ }
+}
