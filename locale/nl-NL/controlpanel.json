@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Liggend (landschap)",
  "starpatrol.krakons": "Krakonen over",
  "starpatrol.days": "Dagen over",
- "starpatrol.date": "Sterrendatum"
+ "starpatrol.date": "Sterrendatum",
+ "starpatrol.answer_seconds": "Bedenktijd (seconden)",
+ "starpatrol.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering.",
+ "starpatrol.listen_during_music": "Luisteren zonder activeringswoord terwijl de muziek speelt",
+ "starpatrol.listen_during_music.hint": "Zet het uit als het apparaat zijn eigen muziek als woorden hoort (een apparaat zonder echo-onderdrukking)."
 }

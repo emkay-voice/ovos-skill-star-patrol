@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Etzanda (horizontala)",
  "starpatrol.krakons": "Geratzen diren krakonak",
  "starpatrol.days": "Geratzen diren egunak",
- "starpatrol.date": "Izar data"
+ "starpatrol.date": "Izar data",
+ "starpatrol.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "starpatrol.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik.",
+ "starpatrol.listen_during_music": "Entzun esnatze-hitzik gabe musika jotzen ari den bitartean",
+ "starpatrol.listen_during_music.hint": "Desaktibatu gailuak bere musika hitz gisa entzuten badu (oihartzun-ezabapenik gabeko gailua)."
 }

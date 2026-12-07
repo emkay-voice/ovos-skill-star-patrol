@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Quer (Querformat)",
  "starpatrol.krakons": "Krakonen übrig",
  "starpatrol.days": "Tage übrig",
- "starpatrol.date": "Sternzeit"
+ "starpatrol.date": "Sternzeit",
+ "starpatrol.answer_seconds": "Bedenkzeit (Sekunden)",
+ "starpatrol.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung.",
+ "starpatrol.listen_during_music": "Ohne Aktivierungswort zuhören, während die Musik spielt",
+ "starpatrol.listen_during_music.hint": "Ausschalten, wenn das Gerät seine eigene Musik als Worte hört (ein Gerät ohne Echounterdrückung)."
 }
