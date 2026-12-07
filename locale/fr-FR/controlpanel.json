@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Couché (paysage)",
  "starpatrol.krakons": "Krakons restants",
  "starpatrol.days": "Jours restants",
- "starpatrol.date": "Date stellaire"
+ "starpatrol.date": "Date stellaire",
+ "starpatrol.answer_seconds": "Temps de réflexion (secondes)",
+ "starpatrol.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel.",
+ "starpatrol.listen_during_music": "Écouter sans mot d'activation pendant la musique",
+ "starpatrol.listen_during_music.hint": "Désactivez-le si l'appareil entend sa propre musique comme des mots (un appareil sans annulation d'écho)."
 }

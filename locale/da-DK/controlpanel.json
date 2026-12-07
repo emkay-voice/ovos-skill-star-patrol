@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Liggende (landskab)",
  "starpatrol.krakons": "Krakoner tilbage",
  "starpatrol.days": "Dage tilbage",
- "starpatrol.date": "Stjernedato"
+ "starpatrol.date": "Stjernedato",
+ "starpatrol.answer_seconds": "Betænkningstid (sekunder)",
+ "starpatrol.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse.",
+ "starpatrol.listen_during_music": "Lyt uden vækkeord, mens musikken spiller",
+ "starpatrol.listen_during_music.hint": "Slå det fra, hvis enheden hører sin egen musik som ord (en enhed uden ekkodæmpning)."
 }

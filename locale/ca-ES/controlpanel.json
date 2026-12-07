@@ -21,5 +21,9 @@
  "starpatrol.layout_landscape": "Ajaguda (horitzontal)",
  "starpatrol.krakons": "Kracons que queden",
  "starpatrol.days": "Dies que queden",
- "starpatrol.date": "Data estel·lar"
+ "starpatrol.date": "Data estel·lar",
+ "starpatrol.answer_seconds": "Temps per pensar (segons)",
+ "starpatrol.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable.",
+ "starpatrol.listen_during_music": "Escoltar sense paraula d'activació mentre sona la música",
+ "starpatrol.listen_during_music.hint": "Desactiva-ho si el dispositiu sent la seva pròpia música com a paraules (un dispositiu sense cancel·lació d'eco)."
 }
