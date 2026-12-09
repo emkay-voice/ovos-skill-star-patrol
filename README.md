@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#1E3A8A' width='50' height='50' style='vertical-align:bottom'/> Star Patrol
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/icon.png' card_color='#1E3A8A' width='50' height='50' style='vertical-align:bottom'/> Star Patrol
 
 **Command the starship Emkay by voice.** The Krakons have come into the galaxy, and you are the
 captain: hunt them down, quadrant by quadrant, with shields, lasers and torpedoes – before time
@@ -6,7 +6,7 @@ runs out. A voice game after the classic space game from 1971 that many of us fi
 old home and school computers, with the bridge's control panel glowing on the screen and the jam band
 playing. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Star Patrol on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Star Patrol on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/screenshot.png' alt='Star Patrol on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-star-patrol/main/screenshot-portrait.png' alt='Star Patrol on a standing screen' height='300'/>
 
 ## Examples
 
