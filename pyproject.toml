@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-star-patrol"
-version = "0.1.0a7"
+version = "0.1.0a8"
 description = "Star Patrol: command the starship Emkay by voice - hunt the Krakons across the galaxy, sector by sector, with shields, lasers and torpedoes. A voice game after the classic 1971 space game. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
