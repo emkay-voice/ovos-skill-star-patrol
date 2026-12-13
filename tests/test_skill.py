@@ -165,3 +165,14 @@ def test_background_music_is_low_and_steady(skill):
             break
         time.sleep(0.05)
     assert played and played[-1]["steady"] is True and played[-1]["volume"] <= 0.15
+
+
+def test_show_the_rules(skill):
+    """Like the board games: the rules as a page of their own, read aloud - the next turn shows the bridge again."""
+    skill.handle_play(say("play star patrol"))
+    days = skill.game.g.get("days")
+    turn(skill, "show the rules")
+    assert skill.said[-1].startswith("You command the starship Emkay")
+    assert skill.game.g.get("days") == days                   # reading the rules costs no time
+    turn(skill, "status")
+    assert not skill.said[-1].startswith("You command the starship Emkay")

@@ -253,5 +253,19 @@
   "hud_green": "ALT ROLIG",
   "hud_yellow": "LAV ENERGI",
   "hud_docked": "LAGT TIL"
- }
+ },
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_page": [
+  "Du fører romskipet Emkay: ødelegg alle krakonene i galaksen før 40 dager er gått.",
+  "Fly med kurs og warp – kurs 1 er høyre, 3 opp, 5 venstre, 7 ned – eller bare si fly opp. Warp 1 er en kvadrant.",
+  "Skann viser kvadranten du er i; langtrekkende skanner kvadrantene rundt den.",
+  "Skyt med laser og energi, for eksempel laser 300, eller en torpedo i en kurs. Hev skjoldene før krakonene skyter.",
+  "Dokk ved en stjernebase, så er energi og torpedoer fulle igjen.",
+  "Svikter skjoldene, går energien tom eller er dagene gått, er oppdraget tapt. Si hjelp for kommandoene."
+ ]
 }

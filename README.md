@@ -15,7 +15,7 @@ playing. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 "shields 500"   "shields full"      "lasers 300"
 "torpedo"       "torpedo course 3"  "torpedo course 2.5"
 "fly up"        "fly left 3 sectors"   "course 7 warp 1"   "course 2.5 warp 0.5"
-"scan"   "long range scan"   "computer"   "nearest base"   "status"   "help"
+"scan"   "long range scan"   "computer"   "nearest base"   "status"   "help"   "show the rules"
 "stop playing"
 
 "spil Star Patrol", "skjold 500", "torpedo kurs 3", "flyv op", "kurs 2,5 warp 1",

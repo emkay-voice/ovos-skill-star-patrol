@@ -257,5 +257,19 @@
   "hud_green": "TOT TRANQUIL",
   "hud_yellow": "POCA ENERGIA",
   "hud_docked": "ATRACATS"
- }
+ },
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_page": [
+  "Comandes la nau Emkay: destrueix tots els Kracons de la galàxia abans que passin 40 dies.",
+  "Vola amb rumb i curvatura – rumb 1 és dreta, 3 amunt, 5 esquerra, 7 avall – o digues simplement vola amunt. Curvatura 1 és un quadrant.",
+  "Escaneja mostra el teu quadrant; l'escàner de llarg abast, els quadrants del voltant.",
+  "Dispara el làser amb energia, per exemple làser 300, o un torpede amb un rumb. Puja els escuts abans que disparin els Kracons.",
+  "Atraca en una base estel·lar i l'energia i els torpedes tornen a estar plens.",
+  "Si fallen els escuts, s'acaba l'energia o passen els dies, la missió està perduda. Digues ajuda per a les ordres."
+ ]
 }

@@ -253,5 +253,19 @@
   "hud_green": "TOUT VA BIEN",
   "hud_yellow": "ÉNERGIE FAIBLE",
   "hud_docked": "AMARRÉ"
- }
+ },
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_page": [
+  "Tu commandes le vaisseau Emkay : détruis tous les Krakons de la galaxie avant que 40 jours soient passés.",
+  "Vole avec cap et distorsion – cap 1 à droite, 3 en haut, 5 à gauche, 7 en bas – ou dis simplement vole en haut. Distorsion 1, c'est un quadrant.",
+  "Le scan montre ton quadrant ; le scan longue portée, les quadrants autour.",
+  "Tire au laser avec de l'énergie, par exemple laser 300, ou une torpille sur un cap. Lève les boucliers avant que les Krakons tirent.",
+  "Amarre-toi à une base stellaire, et l'énergie et les torpilles sont de nouveau pleines.",
+  "Si les boucliers lâchent, si l'énergie s'épuise ou si les jours sont passés, la mission est perdue. Dis aide pour les commandes."
+ ]
 }

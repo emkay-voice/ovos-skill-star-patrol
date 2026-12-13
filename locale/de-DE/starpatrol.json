@@ -254,5 +254,19 @@
   "hud_green": "ALLES RUHIG",
   "hud_yellow": "WENIG ENERGIE",
   "hud_docked": "ANGEDOCKT"
- }
+ },
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_page": [
+  "Du führst das Raumschiff Emkay: zerstöre alle Krakonen der Galaxis, bevor 40 Tage um sind.",
+  "Flieg mit Kurs und Warp – Kurs 1 ist rechts, 3 hoch, 5 links, 7 runter – oder sag einfach flieg hoch. Warp 1 ist ein Quadrant.",
+  "Scan zeigt den Quadranten, in dem du bist; Langstreckenscan die Quadranten ringsum.",
+  "Schieß mit Laser und Energie, zum Beispiel Laser 300, oder mit einem Torpedo auf einem Kurs. Fahr die Schilde hoch, bevor die Krakonen schießen.",
+  "Dock an einer Sternenbasis an, dann sind Energie und Torpedos wieder voll.",
+  "Versagen die Schilde, geht die Energie aus oder sind die Tage um, ist die Mission verloren. Sag Hilfe für die Befehle."
+ ]
 }

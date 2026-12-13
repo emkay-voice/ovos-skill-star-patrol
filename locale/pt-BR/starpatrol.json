@@ -253,5 +253,19 @@
   "hud_green": "TUDO CALMO",
   "hud_yellow": "POUCA ENERGIA",
   "hud_docked": "ATRACADOS"
- }
+ },
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Você comanda a nave Emkay: destrua todos os Kracons da galáxia antes que passem 40 dias.",
+  "Voe com rumo e dobra – rumo 1 é direita, 3 cima, 5 esquerda, 7 baixo – ou diga simplesmente voe para cima. Dobra 1 é um quadrante.",
+  "A varredura mostra o seu quadrante; o scanner de longo alcance, os quadrantes em volta.",
+  "Dispare o laser com energia, por exemplo laser 300, ou um torpedo num rumo. Levante os escudos antes que os Kracons atirem.",
+  "Atraque numa base estelar e a energia e os torpedos voltam a ficar cheios.",
+  "Se os escudos falharem, a energia acabar ou os dias passarem, a missão está perdida. Diga ajuda para os comandos."
+ ]
 }

@@ -254,5 +254,18 @@
   "hud_green": "DENA LASAI",
   "hud_yellow": "ENERGIA GUTXI",
   "hud_docked": "ATRAKATUTA"
- }
+ },
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_page": [
+  "Emkay izar-ontzia gidatzen duzu: suntsitu galaxiako krakon guztiak 40 egun igaro baino lehen.",
+  "Hegan egin norabidearekin eta warparekin – 1 norabidea eskuina da, 3 gora, 5 ezkerra, 7 behera – edo esan besterik gabe hegan egin gora. Warp 1 koadrante bat da.",
+  "Eskaneatu zauden koadrantea erakusten du; irismen luzeko eskanerrak inguruko koadranteak.",
+  "Tiro egin laserrarekin eta energiarekin, adibidez laserra 300, edo torpedo bat norabide batean. Igo ezkutuak krakonek tiro egin baino lehen.",
+  "Atrakatu izar-base batean, eta energia eta torpedoak beteta daude berriro.",
+  "Ezkutuek huts egiten badute, energia agortzen bada edo egunak igarotzen badira, misioa galdu da. Esan laguntza aginduetarako."
+ ]
 }

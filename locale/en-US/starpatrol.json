@@ -255,5 +255,19 @@
   "hud_green": "ALL CLEAR",
   "hud_yellow": "LOW ENERGY",
   "hud_docked": "DOCKED"
- }
+ },
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_page": [
+  "You command the starship Emkay: destroy every Krakon in the galaxy before 40 days are gone.",
+  "Fly with course and warp - course 1 is right, 3 up, 5 left, 7 down - or just say fly up. Warp 1 is one quadrant.",
+  "Scan shows the quadrant you are in; long range scan the quadrants around it.",
+  "Fire lasers with energy, for example lasers 300, or a torpedo at a course. Raise the shields before the Krakons fire.",
+  "Dock at a starbase, and energy and torpedoes are full again.",
+  "If the shields fail, the energy runs out or the days are gone, the mission is lost. Say help for the commands."
+ ]
 }

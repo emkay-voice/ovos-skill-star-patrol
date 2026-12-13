@@ -251,5 +251,19 @@
   "hud_green": "TODO TRANQUILO",
   "hud_yellow": "POUCA ENERXÍA",
   "hud_docked": "ATRACADOS"
- }
+ },
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Mandas a nave Emkay: destrúe todos os Kracóns da galaxia antes de que pasen 40 días.",
+  "Voa con rumbo e curvatura – rumbo 1 é dereita, 3 arriba, 5 esquerda, 7 abaixo – ou di simplemente voa arriba. Curvatura 1 é un cuadrante.",
+  "Escanea mostra o teu cuadrante; o escáner de longo alcance, os cuadrantes de arredor.",
+  "Dispara o láser con enerxía, por exemplo láser 300, ou un torpedo cun rumbo. Sobe os escudos antes de que disparen os Kracóns.",
+  "Atraca nunha base estelar e a enerxía e os torpedos volven estar cheos.",
+  "Se fallan os escudos, se acaba a enerxía ou pasan os días, a misión está perdida. Di axuda para as ordes."
+ ]
 }

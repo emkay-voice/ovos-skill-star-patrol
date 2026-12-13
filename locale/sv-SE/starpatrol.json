@@ -254,5 +254,19 @@
   "hud_green": "ALLT LUGNT",
   "hud_yellow": "LÅG ENERGI",
   "hud_docked": "DOCKAD"
- }
+ },
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_page": [
+  "Du för rymdskeppet Emkay: förstör alla krakoner i galaxen innan 40 dagar har gått.",
+  "Flyg med kurs och warp – kurs 1 är höger, 3 upp, 5 vänster, 7 ner – eller säg bara flyg upp. Warp 1 är en kvadrant.",
+  "Skanna visar kvadranten du är i; långdistansskanner kvadranterna runt omkring.",
+  "Skjut med laser och energi, till exempel laser 300, eller en torped i en kurs. Höj skölden innan krakonerna skjuter.",
+  "Docka vid en stjärnbas, så är energi och torpeder fulla igen.",
+  "Sviktar skölden, tar energin slut eller har dagarna gått, är uppdraget förlorat. Säg hjälp för kommandona."
+ ]
 }

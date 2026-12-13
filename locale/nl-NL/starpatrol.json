@@ -252,5 +252,19 @@
   "hud_green": "ALLES RUSTIG",
   "hud_yellow": "WEINIG ENERGIE",
   "hud_docked": "AANGEMEERD"
- }
+ },
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_page": [
+  "Jij voert het ruimteschip Emkay: vernietig alle Krakonen in het melkwegstelsel voordat 40 dagen voorbij zijn.",
+  "Vlieg met koers en warp – koers 1 is rechts, 3 omhoog, 5 links, 7 omlaag – of zeg gewoon vlieg omhoog. Warp 1 is één kwadrant.",
+  "Scan toont het kwadrant waar je bent; langeafstandsscan de kwadranten eromheen.",
+  "Schiet met laser en energie, bijvoorbeeld laser 300, of met een torpedo op een koers. Zet de schilden op voordat de Krakonen schieten.",
+  "Meer aan bij een sterrenbasis, en energie en torpedo's zijn weer vol.",
+  "Bezwijken de schilden, is de energie op of zijn de dagen om, dan is de missie verloren. Zeg help voor de commando's."
+ ]
 }

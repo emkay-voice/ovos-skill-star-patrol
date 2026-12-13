@@ -253,5 +253,19 @@
   "hud_green": "TUTTO CALMO",
   "hud_yellow": "POCA ENERGIA",
   "hud_docked": "ATTRACCATI"
- }
+ },
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_page": [
+  "Comandi l'astronave Emkay: distruggi tutti i Kraconi della galassia prima che passino 40 giorni.",
+  "Vola con rotta e curvatura – rotta 1 è destra, 3 su, 5 sinistra, 7 giù – oppure di' semplicemente vola su. Curvatura 1 è un quadrante.",
+  "Scansione mostra il tuo quadrante; la scansione a lungo raggio i quadranti intorno.",
+  "Spara con il laser e l'energia, per esempio laser 300, o un siluro su una rotta. Alza gli scudi prima che i Kraconi sparino.",
+  "Attracca a una base stellare, ed energia e siluri tornano pieni.",
+  "Se gli scudi cedono, l'energia finisce o i giorni passano, la missione è persa. Di' aiuto per i comandi."
+ ]
 }
