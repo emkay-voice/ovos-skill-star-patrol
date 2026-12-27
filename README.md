@@ -82,18 +82,38 @@ rock on red alert, bossa nova when you are docked, and a march when the galaxy i
 
 ## Settings
 
-In the control panel (*Star Patrol*, under Everyday): the game on now or the saved one, start it on the device, start over, stop – and:
+In the control panel (*Star Patrol*, under Everyday): the game on now or the saved one, start it on the device, start over, stop, and change the settings below.
 
-- **Show pictures** – on.
-- **Music from the jam band** – on, at **20 %**. It is background music: low, and never turned down while Emkay speaks.
-- **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
-
-**Time to think** (`answer_seconds`, 60 seconds): your move is heard without the wake word,
+Your move is heard without the wake word,
 however long you think – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening). After a quiet while it says "take your time", then "are you
 still there?", and then the game waits, saved, for the wake word.
 
-**Listen without the wake word while the music plays** (`listen_during_music`, on): turn it off on a
-device that hears its own music as words (one without echo cancellation).
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-star-patrol.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `pictures` | `true` | Show pictures on the screen |
+| `music` | `true` | Background music from the [jam band](https://github.com/emkay-voice/ovos-skill-jamband) |
+| `music_volume` | `20` | How loud the music is, 5–100 |
+| `layout` | `"auto"` | `"auto"` (as the screen stands), `"portrait"` or `"landscape"` |
+| `listen_during_music` | `true` | Hear you without the wake word while the music plays. Turn it off on a device that hears its own music as words |
+| `answer_seconds` | `60` | How long it waits for your move before it says "take your time" |
+| `break_seconds` | `600` | After "I need a break": how long it listens for "ready" before it wants the wake word |
+| `calm` | not set | `true` gives half as long again to answer. Not set, it follows the learner in [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), if you have it |
+
+For example, no music and more time to think:
+
+```json
+{
+  "music": false,
+  "answer_seconds": 120
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work from the next game.
 
 ## For developers
 
